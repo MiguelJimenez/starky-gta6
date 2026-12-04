@@ -1,0 +1,19 @@
+{
+  "name": "Starky GTA VI — Ruta Óptima",
+  "short_name": "GTA VI Ruta",
+  "description": "Checklist interactivo paso a paso de progreso óptimo para GTA VI (EN/ES), perdibles, 8 upgrades, armas únicas, 4 guardados y mapa de Leonida.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f1a",
+  "theme_color": "#131a2b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

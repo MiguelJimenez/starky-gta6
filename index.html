@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#131a2b">
+  <title>GTA VI · Ruta Óptima 100% (Starky)</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <div class="brand-badge">VI</div>
+          <div>
+            <h1>GTA VI · Ruta Óptima</h1>
+            <div class="brand-sub">Checklist cronológico EN/ES · Sin spoilers por defecto</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button id="syncBtn" class="sync-pill" title="Configurar o sincronizar con GitHub Gist">
+            <span class="sync-dot"></span>
+            <span id="syncText">Local</span>
+          </button>
+        </div>
+      </div>
+      <div class="progress-strip">
+        <div class="progress-bar"><div id="globalFill" class="progress-fill"></div></div>
+        <div id="globalLabel" class="progress-label">0 / 0 (0%)</div>
+      </div>
+    </div>
+
+    <nav id="tabs" class="tabs" aria-label="Secciones"></nav>
+  </header>
+
+  <main class="container">
+    <section id="nextStepSlot"></section>
+
+    <section id="controlsBar" class="controls">
+      <div class="search-wrap">
+        <input id="searchInput" class="search-input" type="search"
+               placeholder="¿Por qué misión vas? Busca en inglés, español, zona o arma…">
+        <button id="clearSearch" class="search-clear" hidden aria-label="Limpiar búsqueda">✕</button>
+      </div>
+      <button id="onlyPendingBtn" class="toggle-chip">Solo pendientes</button>
+      <button id="onlyMissableBtn" class="toggle-chip">Solo perdibles</button>
+    </section>
+
+    <section id="whereBannerSlot"></section>
+    <section id="viewRoot"></section>
+  </main>
+
+  <!-- MODAL: SINCRONIZACIÓN GITHUB GIST -->
+  <div id="syncModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
+    <div class="modal">
+      <h3 id="syncModalTitle">☁️ Sincronización PC ↔ Móvil (GitHub Gist privado)</h3>
+      <p>Tu progreso se guarda siempre al instante en este dispositivo y se sincroniza automáticamente con un <strong>Gist privado</strong> en tu cuenta de GitHub (0 servidores externos).</p>
+      <p><strong>Paso único (30 s):</strong> crea un token personal de GitHub con <strong>solo permiso <code>gist</code></strong> en <a href="https://github.com/settings/tokens/new?scopes=gist&description=Starky-GTA6" target="_blank" rel="noopener">github.com/settings/tokens/new</a> y pégalo aquí una sola vez en tu PC y otra en tu móvil POCO.</p>
+
+      <label class="field-label" for="ghTokenInput">GitHub Personal Access Token (permiso: gist)</label>
+      <input id="ghTokenInput" class="field-input" type="password" placeholder="ghp_... o github_pat_...">
+
+      <label class="field-label" for="ghGistInput">Gist ID (opcional — se busca o crea automáticamente)</label>
+      <input id="ghGistInput" class="field-input" type="text" placeholder="Se rellena solo al conectar">
+
+      <div id="syncMeta" style="margin-top:10px; font-size:0.8rem; color:var(--muted);"></div>
+
+      <div class="modal-actions">
+        <button id="exportJsonBtn" class="btn btn-ghost btn-sm">⬇ Exportar JSON</button>
+        <label class="btn btn-ghost btn-sm" style="cursor:pointer;">
+          ⬆ Importar JSON
+          <input id="importJsonInput" type="file" accept=".json,application/json" hidden>
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button id="disconnectGistBtn" class="btn btn-danger btn-sm" hidden>Desconectar</button>
+        <button id="closeSyncModal" class="btn btn-ghost">Cerrar</button>
+        <button id="syncNowBtn" class="btn btn-cyan" hidden>🔄 Sincronizar ahora</button>
+        <button id="connectGistBtn" class="btn btn-primary">Conectar y sincronizar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ALERTA PUNTO DE NO RETORNO -->
+  <div id="ponrModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ponrModalTitle">
+    <div class="modal">
+      <h3 id="ponrModalTitle">🚨 ¡Alto! Punto de No Retorno</h3>
+      <p id="ponrDesc"></p>
+      <ul id="ponrList" style="padding-left:18px; font-size:0.85rem; color:#ffd0d6;"></ul>
+      <div class="modal-actions">
+        <button id="ponrReviewBtn" class="btn btn-cyan">Revisar pendientes</button>
+        <button id="ponrProceedBtn" class="btn btn-danger">Marcar de todos modos</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
