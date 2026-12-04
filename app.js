@@ -193,6 +193,13 @@
     document.getElementById("ponrModal").classList.remove("open");
   }
 
+  function openRegionOnMap(regionId) {
+    ui.selectedRegion = regionId;
+    ui.tab = "map";
+    renderAll();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function locateStepInRoute(stepId) {
     const st = DATA.steps.find((x) => x.id === stepId);
     if (!st) return;
@@ -373,14 +380,31 @@
         <button class="char-chip ${dual.lucia ? "on" : ""}" data-dual="${step.id}:lucia">${dual.lucia ? "✓" : "○"} Lucía</button>
       </div>` : "";
 
+    const pins = Array.isArray(step.mapPins) ? step.mapPins : [];
+    let footerMapHtml = "";
+    if (pins.length === 1) {
+      footerMapHtml = `<a class="btn btn-cyan btn-sm" href="${escapeHtml(step.mapUrl)}" target="_blank" rel="noopener" title="${escapeHtml(step.mapPinLabel || "Pin exacto en MapGenie")}">🎯 Pin exacto (MapGenie)</a>`;
+    } else if (pins.length > 1) {
+      footerMapHtml = `<a class="btn btn-cyan btn-sm" href="${escapeHtml(step.mapUrl)}" target="_blank" rel="noopener" title="${escapeHtml(step.mapPinLabel || "Pines exactos en MapGenie")}">🎯 Ver ${pins.length} pines (MapGenie)</a>`;
+    } else if (step.mapUrl) {
+      footerMapHtml = `<a class="btn btn-cyan btn-sm" href="${escapeHtml(step.mapUrl)}" target="_blank" rel="noopener" title="${escapeHtml(step.mapPinLabel || "Mapa filtrado")}">🗺️ Mapa filtrado</a>`;
+    } else {
+      footerMapHtml = `
+        <button class="btn btn-ghost btn-sm" data-goto-region="${escapeHtml(step.region)}">📍 Zona: ${escapeHtml(reg.short)}</button>
+        <a class="btn btn-ghost btn-sm" href="${escapeHtml(step.guideUrl)}" target="_blank" rel="noopener">📖 Guía misión</a>`;
+    }
+
     const detailsHtml = expanded ? `
       <div class="step-details">
         <p><strong>Detalle completo:</strong> ${escapeHtml(step.details)}</p>
         ${step.reward ? `<p><strong>Recompensa:</strong> ${escapeHtml(step.reward)}</p>` : ""}
         <p><strong>Ubicación exacta:</strong> ${escapeHtml(step.location)} (${escapeHtml(reg.county)})</p>
+        ${step.mapPinLabel ? `<p><strong>Mapa filtrado:</strong> ${escapeHtml(step.mapPinLabel)} <span style="color:var(--muted);">(oculta el resto de iconos automáticamente)</span></p>` : ""}
         <div class="detail-links">
-          <a class="btn btn-cyan btn-sm" href="${escapeHtml(step.mapUrl)}" target="_blank" rel="noopener">🗺️ Ver en mapa interactivo</a>
-          <a class="btn btn-ghost btn-sm" href="${escapeHtml(step.guideUrl)}" target="_blank" rel="noopener">📖 Fuente / Walkthrough</a>
+          ${pins.length > 0 ? `<a class="btn btn-cyan btn-sm" href="${escapeHtml(step.mapUrl)}" target="_blank" rel="noopener">🎯 ${pins.length === 1 ? "Abrir pin exacto en MapGenie" : `Abrir ${pins.length} pines en MapGenie`}</a>` : ""}
+          ${step.gtabaseUrl ? `<a class="btn btn-ghost btn-sm" href="${escapeHtml(step.gtabaseUrl)}" target="_blank" rel="noopener">🗺️ Categoría filtrada (GTABase)</a>` : ""}
+          <button class="btn btn-ghost btn-sm" data-goto-region="${escapeHtml(step.region)}">📍 Ver zona en Mapa Leonida</button>
+          <a class="btn btn-ghost btn-sm" href="${escapeHtml(step.guideUrl)}" target="_blank" rel="noopener">📖 Guía / Walkthrough</a>
           ${step.saveSlotId ? `<button class="btn btn-ghost btn-sm" data-goto-saves="1">💾 Abrir Gestor de 4 Guardados</button>` : ""}
         </div>
       </div>` : "";
@@ -405,7 +429,7 @@
           ${dualHtml}
           <div class="step-footer">
             <button class="btn btn-ghost btn-sm" data-expand="${step.id}">${expanded ? "▲ Ocultar detalle" : "▼ Ver detalle completo"}</button>
-            <a class="btn btn-ghost btn-sm" href="${escapeHtml(step.mapUrl)}" target="_blank" rel="noopener">🗺️ Mapa</a>
+            ${footerMapHtml}
             ${showLocateBtn ? `<button class="btn btn-ghost btn-sm" data-locate="${step.id}">📍 Estoy aquí</button>` : ""}
           </div>
           ${detailsHtml}
@@ -438,6 +462,9 @@
         ui.tab = "saves";
         renderAll();
       });
+    });
+    root.querySelectorAll("[data-goto-region]").forEach((btn) => {
+      btn.addEventListener("click", () => openRegionOnMap(btn.dataset.gotoRegion));
     });
   }
 
@@ -527,8 +554,8 @@
         </p>
         <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
           <span class="badge b-upgrade" style="font-size:0.82rem; padding:5px 10px;">Progreso robos: ${totalHit} / ${totalMax}</span>
-          <a class="btn btn-primary btn-sm" href="${DATA.mapLinks.lostgamerRobberies}" target="_blank" rel="noopener">🗺️ Abrir Mapa de 287 Robos (Lostgamer)</a>
-          <a class="btn btn-cyan btn-sm" href="${DATA.mapLinks.gtabaseAll}" target="_blank" rel="noopener">🗺️ Mapa General GTABase</a>
+          <a class="btn btn-cyan btn-sm" href="${DATA.mapLinks.mapgenie}" target="_blank" rel="noopener">🎯 Mapa MapGenie (Leonida)</a>
+          <a class="btn btn-primary btn-sm" href="${DATA.mapLinks.lostgamerRobberies}" target="_blank" rel="noopener">🗺️ Mapa de 287 Robos (Lostgamer)</a>
         </div>
       </div>
       <div class="grid-2">
@@ -553,7 +580,10 @@
                 </div>
               </div>
               <p style="font-size:0.83rem; color:#d2dcf5; margin:6px 0 10px;"><strong>Táctica:</strong> ${escapeHtml(r.tactic)}</p>
-              <a class="btn btn-ghost btn-sm" href="${escapeHtml(r.mapUrl)}" target="_blank" rel="noopener">🗺️ Ver ubicaciones en mapa</a>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;">
+                <a class="btn btn-cyan btn-sm" href="${escapeHtml(r.mapUrl)}" target="_blank" rel="noopener">${escapeHtml(r.mapLabel || "🗺️ Ver ubicaciones en mapa")}</a>
+                ${r.secondaryUrl ? `<a class="btn btn-ghost btn-sm" href="${escapeHtml(r.secondaryUrl)}" target="_blank" rel="noopener">${escapeHtml(r.secondaryLabel)}</a>` : ""}
+              </div>
             </div>`;
         }).join("")}
       </div>`;
@@ -601,8 +631,9 @@
             ${nodesSvg}
           </svg>
           <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
-            <a class="btn btn-cyan btn-sm" href="${DATA.mapLinks.gtabaseAll}" target="_blank" rel="noopener">🌐 Mapa Completo GTABase</a>
-            <a class="btn btn-ghost btn-sm" href="${DATA.mapLinks.gtabaseWeapons}" target="_blank" rel="noopener">🔫 123 Armas Únicas (GTABase)</a>
+            <a class="btn btn-cyan btn-sm" href="${DATA.mapLinks.mapgenie}" target="_blank" rel="noopener">🎯 MapGenie (Leonida)</a>
+            <a class="btn btn-ghost btn-sm" href="${DATA.mapLinks.gtabaseWeapons}" target="_blank" rel="noopener">🔫 Armas Únicas (GTABase)</a>
+            <a class="btn btn-ghost btn-sm" href="${DATA.mapLinks.gtabaseOperations}" target="_blank" rel="noopener">🏴 Operaciones (GTABase)</a>
             <a class="btn btn-ghost btn-sm" href="${DATA.mapLinks.lostgamerRobberies}" target="_blank" rel="noopener">💰 287 Robos (Lostgamer)</a>
           </div>
         </div>

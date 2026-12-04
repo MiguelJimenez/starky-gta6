@@ -1,6 +1,6 @@
-/* Starky GTA VI — Dataset Maestro Verificado */
+/* Starky GTA VI — Dataset Maestro Verificado (v1.2 · MapGenie Exact Pins + IGN Walkthroughs) */
 window.GTAVI_DATA = {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "updated": "2026-12-04",
   "mapLinks": {
     "gtabaseAll": "https://www.gtabase.com/gta-6/map/",
@@ -8,7 +8,9 @@ window.GTAVI_DATA = {
     "lostgamerRobberies": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies",
     "lostgamerBase": "https://lostgamer.io/maps/grand-theft-auto-vi/",
     "metaforge": "https://metaforge.app/gta-6",
-    "ignWalkthrough": "https://www.ign.com/wikis/gta-6/Walkthrough"
+    "ignWalkthrough": "https://www.ign.com/wikis/gta-6/Walkthrough",
+    "mapgenie": "https://mapgenie.io/grand-theft-auto-6/maps/leonida",
+    "gtabaseOperations": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
   },
   "regions": [
     {
@@ -190,7 +192,10 @@ window.GTAVI_DATA = {
       "chapter": "Capítulo 2+",
       "reward": "~$6,000 a $10,000 en billetes marcados por cajero",
       "tactic": "Método más rápido y limpio sobre la marcha: remolca con vehículo adecuado sin confrontar multitudes ni vigilar rehenes.",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies"
+      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=towable-atm",
+      "mapLabel": "🗺️ Ver 127 Cajeros (GTABase filtrado)",
+      "secondaryUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?search=Towable",
+      "secondaryLabel": "🎯 Filtrar en MapGenie"
     },
     {
       "id": "rob-jewelry",
@@ -199,7 +204,10 @@ window.GTAVI_DATA = {
       "chapter": "Capítulo 2+",
       "reward": "Efectivo, joyas y billetes marcados (sin Key Valuables)",
       "tactic": "Ve con Jason y Lucía juntos y 2 bolsas por personaje (Derecha en cruceta para pasar bolsa/cambiar). Anula alarmas/CCTV en seguridad baja; mantén distancia con clientes (si te placan pulsa Cuadrado/X; NO dispares en forcejeo).",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies"
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090148,1090149,1090150,1090151,1090163,1090164,1090169,1090176,1096686,1096687,1096688,1096689,1090155,1090159,1090162,1090165,1090167,1090168,1090171,1090172",
+      "mapLabel": "🎯 Ver 20 Joyerías (MapGenie)",
+      "secondaryUrl": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab",
+      "secondaryLabel": "🗺️ Ver en GTABase (filtrado)"
     },
     {
       "id": "rob-payday",
@@ -208,7 +216,10 @@ window.GTAVI_DATA = {
       "chapter": "Capítulo 2+",
       "reward": "Billetes marcados, cajas fuertes y cajas de seguridad",
       "tactic": "Ve en pareja con el máximo de bombas adhesivas. Somete primero al guardia, presiona a empleados tras el cristal para evitar persianas metálicas y vuela puertas reforzadas/cajas.",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies"
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090141,1090142,1090143,1090144,1090145,1090146,1090147",
+      "mapLabel": "🎯 Ver 7 Payday Loans (MapGenie)",
+      "secondaryUrl": "https://www.gtabase.com/gta-6/map/?feature=payday-loan",
+      "secondaryLabel": "🗺️ Ver en GTABase (filtrado)"
     },
     {
       "id": "rob-banks",
@@ -217,7 +228,10 @@ window.GTAVI_DATA = {
       "chapter": "Capítulos 3–4",
       "reward": "Gran botín en efectivo y bóvedas",
       "tactic": "Equipo pesado y fuga en pareja. Truco clave: si salta alerta policial conjunta, cambia al compañero, guarda el arma y cámbiale de ropa para limpiarla sin separaros.",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies"
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090123,1090124,1090125,1090126,1090127,1090128,1090129,1090130,1090131,1090132,1096682,1096683,1096684,1096685,1090133,1090134,1090135,1090136,1090137,1090138,1090139,1090140",
+      "mapLabel": "🎯 Ver 22 Bancos (MapGenie)",
+      "secondaryUrl": "https://www.gtabase.com/gta-6/map/?feature=bank",
+      "secondaryLabel": "🗺️ Ver en GTABase (filtrado)"
     },
     {
       "id": "rob-stickups",
@@ -226,7 +240,10 @@ window.GTAVI_DATA = {
       "chapter": "Capítulo 2+",
       "reward": "Efectivo menor, joyas o billetes marcados (72 tiendas, 57 gasolineras, 14 licorerías)",
       "tactic": "Encañona al dependiente e intimida testigos interiores y exteriores antes de que llamen a la policía. Útil de paso, pero menos rentable que ATMs o joyerías.",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies"
+      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=convenience-store",
+      "mapLabel": "🗺️ 72 Tiendas (GTABase filtrado)",
+      "secondaryUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090270,1090271,1090272,1090273,1090274,1090275,1090276,1090277,1090278,1090279,1090280,1090281,1090282,1090283",
+      "secondaryLabel": "🎯 14 Licorerías (MapGenie)"
     }
   ],
   "steps": [
@@ -245,9 +262,11 @@ window.GTAVI_DATA = {
       "tactical": "Secuencia introductoria con Lucía en prisión. Sin objetos perdibles.",
       "details": "Entrevista introductoria de Lucía con su consejero en prisión sobre su arresto y la posibilidad de libertad anticipada.",
       "reward": "Inicio de campaña",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 1
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Prologue_Walkthrough",
+      "order": 1,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-002",
@@ -264,9 +283,11 @@ window.GTAVI_DATA = {
       "tactical": "Primera misión con Jason junto a Donnie y Cal. Tutorial de barco y combate.",
       "details": "Contrabando fallido con Donnie y Cal en territorio de los Kingfishers (Pelican Valley).",
       "reward": "Desbloquea el mundo abierto de Key Lento",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 2
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Gone_Fishing_Walkthrough",
+      "order": 2,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-003",
@@ -283,9 +304,13 @@ window.GTAVI_DATA = {
       "tactical": "Compra arma larga en la armería local. Prerrequisito para Fontanería.",
       "details": "Adquisición de arma larga en Chuck's Tackle & Shot. Forma parte del bloque de 4 misiones previas a Pipework.",
       "reward": "Arma larga desbloqueada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 3
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090009",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Gear_Up_Walkthrough",
+      "order": 3,
+      "mapPins": [
+        1090009
+      ],
+      "mapPinLabel": "Chuck's Tackle & Shot"
     },
     {
       "id": "c1-004",
@@ -302,9 +327,13 @@ window.GTAVI_DATA = {
       "tactical": "Repara el Vapid Ganado en Joey's. No gastes dinero extra en mejoras (el coche se pierde al cerrar Cap. 1).",
       "details": "Reparación del Vapid Ganado en Joey's. Habilita el kit gratuito Ganado Retro Build en Coastal Auto Care para la Ultimate Edition.",
       "reward": "Reparación y entrega de coche",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 4
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090620",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Just_a_Scratch_Walkthrough",
+      "order": 4,
+      "mapPins": [
+        1090620
+      ],
+      "mapPinLabel": "Coastal Auto Care"
     },
     {
       "id": "c1-005",
@@ -321,9 +350,11 @@ window.GTAVI_DATA = {
       "tactical": "Cobra el alquiler de Brian en Moonstone Boutique. Prerrequisito para Fontanería.",
       "details": "Encargo de Brian Heder en Moonstone Boutique en Key Lento.",
       "reward": "Progresión hacia Pipework",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 5
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Lab_Fees_Walkthrough",
+      "order": 5,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-006",
@@ -340,9 +371,11 @@ window.GTAVI_DATA = {
       "tactical": "Completa el viaje con Cal a Hamlet. Al terminar, haz la parada estratégica de mundo abierto.",
       "details": "Desplazamiento con Cal a Hamlet. Completa los 4 prerrequisitos de Pipework y deja el momento óptimo para equiparte y subir Resistencia.",
       "reward": "Desbloquea Pipework",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 6
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Unwanted_Attention_Walkthrough",
+      "order": 6,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-007",
@@ -359,9 +392,15 @@ window.GTAVI_DATA = {
       "tactical": "Sube escaleras traseras de la casa sobre pilotes vecina, fuerza la puerta (dueño hostil) y saquea cocina y dormitorios.",
       "details": "Muy cerca de casa de Jason: estuche en la cocina con el rifle de francotirador legendario Gun Nut SMS-01, más chaleco antibalas gratis, ametralladora, rifle de asalto y caja fuerte en los dormitorios. Sobrevive al salto al Cap. 2.",
       "reward": "Gun Nut SMS-01 + chaleco + 2 armas + caja fuerte",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091821,1099334",
       "guideUrl": "https://www.youtube.com/shorts/O6kkp2TV9gM",
-      "order": 7
+      "order": 7,
+      "mapPins": [
+        1091821,
+        1099334
+      ],
+      "mapPinLabel": "Casa de Jason / Zona Key Lento",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c1-008",
@@ -378,9 +417,13 @@ window.GTAVI_DATA = {
       "tactical": "Justo enfrente de la entrada de casa de Jason, sigue el cartel Yard Sale para ver la escena y llevarte la camiseta.",
       "details": "Venta de garaje de la vecina con su caimán mascota; recompensa con la camiseta del caimán aullando a la luna. Recomendado hacerlo en Cap. 1.",
       "reward": "Camiseta caimán aullando a la luna",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091821",
       "guideUrl": "https://www.reddit.com/r/GTA6/comments/1y119pj/i_found_a_new_friend/",
-      "order": 8
+      "order": 8,
+      "mapPins": [
+        1091821
+      ],
+      "mapPinLabel": "Entrada casa de Jason (Key Lento)"
     },
     {
       "id": "c1-009",
@@ -397,9 +440,14 @@ window.GTAVI_DATA = {
       "tactical": "Bucea al barco hundido al SE de Permit Keys y abre la trampilla bajo un tablón. Pistola silenciada gratis para todo el juego.",
       "details": "Arma sigilosa temprana gratuita destacada por ConquestCapped. Conservas todas tus armas propias al pasar al Cap. 2.",
       "reward": "Pistola silenciada Assassin Nipper .38",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099321",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 9
+      "order": 9,
+      "mapPins": [
+        1099321
+      ],
+      "mapPinLabel": "Assassin Nipper .38 (Barco Permit Keys)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c1-010",
@@ -416,11 +464,31 @@ window.GTAVI_DATA = {
       "tactical": "Escanea el QR #NOFLUSHERS con WAiNK. En la depuradora, tras pulsar el botón rojo, ENTRA TÚ en la cámara y acciónala contigo dentro antes de salir.",
       "details": "Upgrade permanente #4 (+Resistencia máxima). Conduce la furgoneta del Dr. Merle a la depuradora y resuelve el panel. PERDIBLE: si te marchas sin accionar el mecanismo contigo dentro de la cámara pierdes el upgrade definitivamente.",
       "reward": "+Resistencia máxima permanente",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091668,1098882,1098883,1098884,1098885,1098886,1098887,1098888,1098889,1098890,1098891,1098892,1098893,1098894,1098895,1098896",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/permanent-stat-boosts/",
       "upgradeNum": "4",
       "dualChar": true,
-      "order": 10
+      "order": 10,
+      "mapPins": [
+        1091668,
+        1098882,
+        1098883,
+        1098884,
+        1098885,
+        1098886,
+        1098887,
+        1098888,
+        1098889,
+        1098890,
+        1098891,
+        1098892,
+        1098893,
+        1098894,
+        1098895,
+        1098896
+      ],
+      "mapPinLabel": "NoFlusher Homestead + 15 QR Tags",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=waink-noflusher"
     },
     {
       "id": "c1-011",
@@ -437,9 +505,14 @@ window.GTAVI_DATA = {
       "tactical": "Activa la palanca eléctrica en el lateral derecho del edificio grande, mira el suelo del dormitorio, inicia sesión en el PC como «Cleaves» y vence al jefe.",
       "details": "Secreto accesible desde el Cap. 1 en la isla al SO de Pelican Valley (Gullet Marsh). Al derrotar al cangrejo gigante obtienes la SMG única Crashback VF5.",
       "reward": "SMG única Crashback VF5",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099360",
       "guideUrl": "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/",
-      "order": 11
+      "order": 11,
+      "mapPins": [
+        1099360
+      ],
+      "mapPinLabel": "Crabshack V5F (Isla Cangrejo Gigante)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c1-012",
@@ -456,11 +529,14 @@ window.GTAVI_DATA = {
       "tactical": "Entra al contenedor marítimo central (naranja, puertas blancas abiertas), toca la caja ??? y completa las 8 fases (~7 min; el oxígeno no se agota en el túnel de medusas).",
       "details": "Upgrade permanente #3 (+Resistencia máxima al personaje que lo consume). Concluye saltando al verte abajo. Otorga +Resistencia permanente y tatuaje Mind Maze Left Leg Award.",
       "reward": "+Resistencia máxima permanente + tatuaje",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
       "guideUrl": "https://metaforge.app/gta-6/gta-6-mushroom-trip-guide",
       "upgradeNum": "3",
       "dualChar": true,
-      "order": 12
+      "order": 12,
+      "mapPins": [],
+      "mapPinLabel": "Easter Eggs / Curiosidades (GTABase)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
     },
     {
       "id": "c1-013",
@@ -477,9 +553,14 @@ window.GTAVI_DATA = {
       "tactical": "Aprovecha el viaje al norte del lago para entrar al túnel minero bajo el granero al norte de la prisión y llevarte esta pistola de alto daño.",
       "details": "Arma gratuita de alto poder de parada que sobrevive al cierre del Capítulo 1.",
       "reward": "Pistola única Convict Kalinga .50",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099344",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 13
+      "order": 13,
+      "mapPins": [
+        1099344
+      ],
+      "mapPinLabel": "Convict Kalinga .50 (Túnel minero)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c1-014",
@@ -496,9 +577,11 @@ window.GTAVI_DATA = {
       "tactical": "SECRETO PERDIBLE: abre el maletero del coche de Mandy ANTES de hablar con ella; recoge los Puros Macizo del suelo al salir y vuelve a entrar para el diálogo extra.",
       "details": "Antes de hablar con ella abre su maletero (cuchillo de carnicero, cinta, ácido, alambre). Dentro hay tumba trasera, foto de Jason en el despacho, lejía y un supuesto dedo en la tubería del fregadero. Recoge el desatascador frente al dormitorio, supera el minijuego, coge los Puros Macizo al salir y vuelve a entrar (Defuse o Provoke).",
       "reward": "Puros Macizo + pistas perdibles",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
-      "order": 14
+      "order": 14,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-015",
@@ -515,11 +598,13 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE CAP. 1: completa el recado de Shirley ahora; desaparece al cerrar el capítulo.",
       "details": "Otorga perfil criminal positivo, señala Exotic Animals Front, abre Steal the Scooter y guías como Beebom/U7Buy le atribuyen una mejora permanente de Concentración (8.º upgrade alternativo).",
       "reward": "+Concentración (reportado) + perfil positivo",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
       "upgradeNum": "8B",
       "dualChar": false,
-      "order": 15
+      "order": 15,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-016",
@@ -536,9 +621,11 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE CAP. 1: haz el segundo encargo de Shirley en el mismo viaje antes de seguir la historia.",
       "details": "Segunda secundaria perdible de Shirley en Key Lento; desaparece al activar Tourist Trap.",
       "reward": "Secundaria perdible completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
-      "order": 16
+      "order": 16,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-017",
@@ -555,9 +642,15 @@ window.GTAVI_DATA = {
       "tactical": "Elimina a los 4–5 enemigos y escucha o habla con el loro enjaulado para descubrir la caja fuerte oculta.",
       "details": "Operación ilegal del Cap. 1 (Mariana County). Saca todos los Key Valuables para el 100% y abre la caja fuerte ($500–$700).",
       "reward": "Caja fuerte ($500–$700) + Key Valuable",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091987,1090301",
       "guideUrl": "https://mapmaster.io/games/grand-theft-auto-6/guides/Criminals",
-      "order": 17
+      "order": 17,
+      "mapPins": [
+        1091987,
+        1090301
+      ],
+      "mapPinLabel": "Exotic Animals Front + Caja fuerte",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c1-018",
@@ -574,9 +667,14 @@ window.GTAVI_DATA = {
       "tactical": "Realiza un barrido limpio sacando todos los Key Valuables para el 100%.",
       "details": "Segunda operación ilegal del Cap. 1 listada por IGN (botín detallado no confirmado en fuentes verificadas).",
       "reward": "Key Valuables (100%)",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091954",
       "guideUrl": "https://mapmaster.io/games/grand-theft-auto-6/guides/Criminals",
-      "order": 18
+      "order": 18,
+      "mapPins": [
+        1091954
+      ],
+      "mapPinLabel": "Fishing Shacks (Operación ilegal)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c1-019",
@@ -593,11 +691,16 @@ window.GTAVI_DATA = {
       "tactical": "Asalta la base de radar para recoger la escopeta única y la «droga experimental».",
       "details": "Tapadera freelance listada por MapMaster. Nota: GameRIV lista la droga experimental como +Salud permanente, pero ConquestCapped advierte que otros jugadores no notaron efecto.",
       "reward": "Escopeta única + Experimental Drug (disputado)",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091986",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/permanent-stat-boosts/",
       "upgradeNum": "?",
       "dualChar": false,
-      "order": 19
+      "order": 19,
+      "mapPins": [
+        1091986
+      ],
+      "mapPinLabel": "Mill Station Radar Base",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c1-020",
@@ -614,9 +717,13 @@ window.GTAVI_DATA = {
       "tactical": "Misión con Brian y Cal con decisión moral sobre el destino de Arnold (matar o perdonar).",
       "details": "Localización de un corredor junto a Brian y Cal.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 20
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091530",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Hey_Arnold!_Walkthrough",
+      "order": 20,
+      "mapPins": [
+        1091530
+      ],
+      "mapPinLabel": "Crastenburg Hotel (Key Lento)"
     },
     {
       "id": "c1-021",
@@ -633,9 +740,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión de buceo en Leonida Keys.",
       "details": "Introduce las mecánicas de inmersión y exploración submarina.",
       "reward": "Buceo desbloqueado",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 21
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Island_Dreams_Walkthrough",
+      "order": 21,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-022",
@@ -652,9 +761,11 @@ window.GTAVI_DATA = {
       "tactical": "Mudanza de muebles con Cal. Al terminarla, haz el bloque perdible de bienvenida ANTES de liberar a Lucía.",
       "details": "Preparación de la casa antes del regreso de Lucía.",
       "reward": "Habilita tareas de bienvenida",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 22
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Feng_Shui_Walkthrough",
+      "order": 22,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-023",
@@ -671,9 +782,14 @@ window.GTAVI_DATA = {
       "tactical": "ANTES de Coming Home: compra el collar ($475 en The Siren's Chest), haz reparaciones/flores/corte de pelo, recoge los 2 coleccionables de casa y revisita a Mandy.",
       "details": "Inspecciona la terraza y el cobertizo bajo las escaleras para ver el barco de Michael (GTA V) y recoger Lethal by Design y Body Copy (y Dinka Enduro/Crest Kayak en Ultimate). Vuelve al bungalow de Mandy antes de liberar a Lucía para ver su escena opcional con el vecino.",
       "reward": "Collar de Lucía + 2 coleccionables + escena de Mandy",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090176,1091821",
       "guideUrl": "https://www.eurogamer.net/everything-to-do-before-finishing-chapter-one-gta-6",
-      "order": 23
+      "order": 23,
+      "mapPins": [
+        1090176,
+        1091821
+      ],
+      "mapPinLabel": "The Siren's Chest + Casa de Jason"
     },
     {
       "id": "c1-024",
@@ -690,9 +806,11 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE EN MISIÓN: durante la visita al bar, rescata al lagarto «Princesa» para ganar un bonus de Concentración.",
       "details": "Liberación de Lucía. Al pasar por el bar, busca y rescata al lagarto Princesa para obtener una bonificación de Concentración.",
       "reward": "Bonus de Concentración (Lagarto Princesa)",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.eurogamer.es/gta-6-estadisticas-aumentar-salud-concentracion-resistencia",
-      "order": 24
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Coming_Home_Walkthrough",
+      "order": 24,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-025",
@@ -709,9 +827,13 @@ window.GTAVI_DATA = {
       "tactical": "Recupera el paquete perdido de Donnie.",
       "details": "Misión principal de recuperación de mercancía para Donnie en Key Lento.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 25
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090295",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Clean_Up_After_Donnie_Walkthrough",
+      "order": 25,
+      "mapPins": [
+        1090295
+      ],
+      "mapPinLabel": "Caravana de Donnie"
     },
     {
       "id": "c1-026",
@@ -728,9 +850,14 @@ window.GTAVI_DATA = {
       "tactical": "Abre tus cuentas bancarias. Recuerda: al final del Cap. 1 SOLO sobreviven hasta $5,000 en Family Savings.",
       "details": "Trámites bancarios en BuckMe que habilitan la cuenta Family Savings.",
       "reward": "Cuenta Family Savings desbloqueada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 26
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090132",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Buck_Me_Walkthrough",
+      "order": 26,
+      "mapPins": [
+        1090132
+      ],
+      "mapPinLabel": "Banco en Key Lento",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=bank"
     },
     {
       "id": "c1-027",
@@ -747,9 +874,13 @@ window.GTAVI_DATA = {
       "tactical": "Misión conjunta con Brian en Key Lento.",
       "details": "Contrabando conjunto de Jason y Lucía tras su regreso.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 27
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090290",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Down_to_Earth_Walkthrough",
+      "order": 27,
+      "mapPins": [
+        1090290
+      ],
+      "mapPinLabel": "Brian's Lockup (Key Lento)"
     },
     {
       "id": "c1-028",
@@ -766,9 +897,13 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE: recoge los paquetes y entrégaselos A DONNIE ($3,400) ANTES de hacer Clear Skies (Brian solo paga $2,720).",
       "details": "ComicBook sitúa el corte de entrega de Donnie tras Clear Skies y ConquestCapped tras Swamped; completarla ahora garantiza el pago íntegro de $3,400.",
       "reward": "$3,400 (entregando a Donnie)",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090295",
       "guideUrl": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-      "order": 28
+      "order": 28,
+      "mapPins": [
+        1090295
+      ],
+      "mapPinLabel": "Caravana de Donnie (Entregar aquí)"
     },
     {
       "id": "c1-029",
@@ -785,9 +920,13 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE CAP. 1: sal de copas con Cal en el Rusty Anchor y devuélvelo sano a casa.",
       "details": "Secundaria perdible con Cal antes de que cambie el capítulo.",
       "reward": "Secundaria perdible completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089607",
       "guideUrl": "https://www.gtabase.com/gta-6/missions/",
-      "order": 29
+      "order": 29,
+      "mapPins": [
+        1089607
+      ],
+      "mapPinLabel": "The Rusty Anchor (Key Lento)"
     },
     {
       "id": "c1-030",
@@ -804,9 +943,11 @@ window.GTAVI_DATA = {
       "tactical": "Solo iníciala cuando ya hayas entregado los paquetes a Donnie en Find the Lost Drugs.",
       "details": "Encuentro con moteros junto a Donnie.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 30
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Clear_Skies_Walkthrough",
+      "order": 30,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-031",
@@ -823,9 +964,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal de transición con Jason y Lucía.",
       "details": "Avance de la relación y preparativos de vida en Key Lento.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 31
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Building_a_Life_Walkthrough",
+      "order": 31,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-032",
@@ -842,9 +985,11 @@ window.GTAVI_DATA = {
       "tactical": "Salida nocturna con Mattia y Kat. Al terminarla estate atento al teléfono por si salta Clock Out.",
       "details": "Encuentro nocturno con Mattia y Kat que abre la puerta al cierre del capítulo.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 32
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Day_Release_Walkthrough",
+      "order": 32,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-033",
@@ -861,9 +1006,11 @@ window.GTAVI_DATA = {
       "tactical": "Si recibes la llamada de Lucía tras Day Release, recógela en el Community Center antes de las 16:00 (no salta en todas las partidas).",
       "details": "Evento opcional con límite horario; si no se activa en tu partida, márcalo como revisado.",
       "reward": "Escena opcional con Lucía",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-      "order": 33
+      "order": 33,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-034",
@@ -880,9 +1027,11 @@ window.GTAVI_DATA = {
       "tactical": "Combate contra los Kingfishers junto a Brian. Ve equipado con chaleco y munición.",
       "details": "Enfrentamiento contra los Kingfishers previo a Don Gone.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 34
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Swamped_Walkthrough",
+      "order": 34,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-035",
@@ -899,9 +1048,14 @@ window.GTAVI_DATA = {
       "tactical": "OBLIGATORIO ANTES DE ACABAR: saquea el maletero del Blista rojo antes de su destrucción (revólver Donnie's H&L .38) y revisa la estantería del baño de su caravana (gafas).",
       "details": "Botín único perdible dentro de la misión: el revólver único Donnie's H&L .38 y las gafas de aviador de Donnie.",
       "reward": "Revólver Donnie's H&L .38 + Gafas de aviador",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
-      "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 35
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090295",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Don_Gone_Walkthrough",
+      "order": 35,
+      "mapPins": [
+        1090295
+      ],
+      "mapPinLabel": "Caravana de Donnie",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c1-036",
@@ -918,9 +1072,11 @@ window.GTAVI_DATA = {
       "tactical": "Última misión segura del Capítulo 1. Al terminarla haz el guardado en Ranura 1 y blinda tus $5,000.",
       "details": "Reunión con Cal y Lucía justo antes de la cadena de cierre del Capítulo 1.",
       "reward": "Última ventana libre en Key Lento",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 36
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Recalibration_Walkthrough",
+      "order": 36,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-037",
@@ -937,10 +1093,15 @@ window.GTAVI_DATA = {
       "tactical": "1) Guarda en RANURA 1. 2) Mete hasta $5,000 en Family Savings. 3) Gasta el resto en armas/munición. 4) Confirma que no queda ningún perdible de Cap. 1.",
       "details": "Iniciar Tourist Trap elimina efectivo en mano, cuenta corriente BuckMe, alijo temporal de casa y coches mejorados. Sobreviven hasta $5,000 en Family Savings, armas propias/únicas, ropa, tatuajes y relación.",
       "reward": "Economía blindada + Ranura 1 asegurada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091821,1090132",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
       "saveSlotId": "slot1",
-      "order": 37
+      "order": 37,
+      "mapPins": [
+        1091821,
+        1090132
+      ],
+      "mapPinLabel": "Casa de Jason + Banco Key Lento"
     },
     {
       "id": "c1-038",
@@ -957,10 +1118,12 @@ window.GTAVI_DATA = {
       "tactical": "Aceptar la oferta de Mattia encadena automáticamente el cierre del Capítulo 1.",
       "details": "Dispara la secuencia final del Capítulo 1 y bloquea el refugio de Key Lento.",
       "reward": "Encadena cierre del Cap. 1",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Tourist_Trap_Walkthrough",
       "ponrCheckChapter": "ch1",
-      "order": 38
+      "order": 38,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-039",
@@ -977,9 +1140,11 @@ window.GTAVI_DATA = {
       "tactical": "Continuación encadenada tras Trampa para turistas.",
       "details": "Penúltima misión del Capítulo 1.",
       "reward": "Avance de cierre",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 39
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Home_Sweet_Home_Walkthrough",
+      "order": 39,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c1-040",
@@ -996,9 +1161,11 @@ window.GTAVI_DATA = {
       "tactical": "Cierre del Capítulo 1 y llegada al Starlet Motel en Port Gellhorn.",
       "details": "Finaliza el Capítulo 1 y abre el Capítulo 2 en Kelly County.",
       "reward": "Acceso al Capítulo 2",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 40
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Discharge_Time_Walkthrough",
+      "order": 40,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-001",
@@ -1015,9 +1182,13 @@ window.GTAVI_DATA = {
       "tactical": "Primera tarea corta en el motel revisando el contenido de la bolsa.",
       "details": "Inicio del Capítulo 2 en el Starlet Motel de Port Gellhorn.",
       "reward": "Inicio Cap. 2",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 41
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101565",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/What%27s_In_the_Bag%3F_Walkthrough",
+      "order": 41,
+      "mapPins": [
+        1101565
+      ],
+      "mapPinLabel": "Starlet Motel (Port Gellhorn)"
     },
     {
       "id": "c2-002",
@@ -1034,9 +1205,13 @@ window.GTAVI_DATA = {
       "tactical": "ALERTA: si acuerdas pagar a plazos a Linda, retendrá el collar de Lucía; liquida la deuda antes de Checking Out.",
       "details": "Negociación del alquiler de la habitación del Starlet Motel con Linda.",
       "reward": "Refugio Starlet Motel",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 42
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101565",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Overnight_Charges_Walkthrough",
+      "order": 42,
+      "mapPins": [
+        1101565
+      ],
+      "mapPinLabel": "Starlet Motel (Recepción)"
     },
     {
       "id": "c2-003",
@@ -1053,9 +1228,13 @@ window.GTAVI_DATA = {
       "tactical": "Acondicionamiento inicial en el motel.",
       "details": "Primera misión numerada del Cap. 2 según Eurogamer.es.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 43
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101565",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Just_Moved_In_Walkthrough",
+      "order": 43,
+      "mapPins": [
+        1101565
+      ],
+      "mapPinLabel": "Starlet Motel"
     },
     {
       "id": "c2-004",
@@ -1072,9 +1251,11 @@ window.GTAVI_DATA = {
       "tactical": "Tarea breve buscando medicación en el motel.",
       "details": "Precede a la visita a Vicki en la habitación 10.",
       "reward": "Avance hacia Girls' Trip",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 44
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Got_Pills%3F_Walkthrough",
+      "order": 44,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-005",
@@ -1091,9 +1272,11 @@ window.GTAVI_DATA = {
       "tactical": "Salida con Vicki. Al terminarla NO lances todavía la siguiente misión: ve primero a Delights Cabaret esa tarde.",
       "details": "Encuentro con Vicki y visita inicial hacia la zona de Delights Cabaret.",
       "reward": "Habilita baile único de Vicki",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 45
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Girls%27_Trip_Walkthrough",
+      "order": 45,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-006",
@@ -1110,9 +1293,13 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE INMEDIATO: regresa a Delights Cabaret esa misma tarde (~18:00), justo al acabar Girls' Trip y antes de la siguiente misión.",
       "details": "Escena única de Vicki bailando en el escenario principal; abandona el club más adelante y no se repite.",
       "reward": "Interacción única perdible",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089608",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 46
+      "order": 46,
+      "mapPins": [
+        1089608
+      ],
+      "mapPinLabel": "Delights Cabaret (Port Gellhorn)"
     },
     {
       "id": "c2-007",
@@ -1129,9 +1316,13 @@ window.GTAVI_DATA = {
       "tactical": "Obtienes la ganzúa (slim jim) para abrir vehículos.",
       "details": "Trabajo con Moses en Port Gellhorn.",
       "reward": "Ganzúa (slim jim)",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 47
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090285",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Moses_Walkthrough",
+      "order": 47,
+      "mapPins": [
+        1090285
+      ],
+      "mapPinLabel": "Taller de Moses (Port Gellhorn)"
     },
     {
       "id": "c2-008",
@@ -1148,9 +1339,11 @@ window.GTAVI_DATA = {
       "tactical": "Elimina/gestiona el objetivo de la ambulancia en Port Gellhorn.",
       "details": "Misión principal de Lucía en Port Gellhorn.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 48
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Ambulance_Chaser_Walkthrough",
+      "order": 48,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-009",
@@ -1167,9 +1360,13 @@ window.GTAVI_DATA = {
       "tactical": "Cambio de imagen de Lucía en la peluquería.",
       "details": "Tarea obligatoria de personalización en Port Gellhorn.",
       "reward": "Peluquería desbloqueada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 49
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091299",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/New_Look_Walkthrough",
+      "order": 49,
+      "mapPins": [
+        1091299
+      ],
+      "mapPinLabel": "Pearl House Hair Salon"
     },
     {
       "id": "c2-010",
@@ -1186,9 +1383,11 @@ window.GTAVI_DATA = {
       "tactical": "Seguimiento inmediato del cambio de aspecto de Lucía.",
       "details": "Tarea breve de historia en el Starlet Motel.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 50
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/How_Do_I_Look%3F_Walkthrough",
+      "order": 50,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-011",
@@ -1205,9 +1404,11 @@ window.GTAVI_DATA = {
       "tactical": "Cuidados de Jason durante su recuperación en el motel.",
       "details": "Tarea obligatoria de seguimiento en el Starlet Motel.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 51
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Play_Nurse_Walkthrough",
+      "order": 51,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-012",
@@ -1224,9 +1425,11 @@ window.GTAVI_DATA = {
       "tactical": "Gestión de deudas y financiación inicial en Port Gellhorn.",
       "details": "Tarea breve vinculada a la economía de la pareja.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 52
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Behind_on_Payments_Walkthrough",
+      "order": 52,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-013",
@@ -1243,9 +1446,11 @@ window.GTAVI_DATA = {
       "tactical": "Robo de vehículo funcional para moverse por Kelly County.",
       "details": "Misión corta para disponer de transporte habitual en Port Gellhorn.",
       "reward": "Vehículo diario",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 53
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Daily_Driver_Walkthrough",
+      "order": 53,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-014",
@@ -1262,9 +1467,13 @@ window.GTAVI_DATA = {
       "tactical": "Trabajo junto a Dunk. Atento a cobrar el dinero extra opcional del Dr. Bill durante la misión.",
       "details": "Misión principal con Dunk en Port Gellhorn (listados comunitarios señalan dinero extra perdible del Dr. Bill).",
       "reward": "Dinero extra opcional + contactos",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 54
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090288",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Slam_Dunk_Walkthrough",
+      "order": 54,
+      "mapPins": [
+        1090288
+      ],
+      "mapPinLabel": "Caravana de Dunk"
     },
     {
       "id": "c2-015",
@@ -1281,9 +1490,11 @@ window.GTAVI_DATA = {
       "tactical": "Reunión de Jason y Lucía antes de activar el cambio libre.",
       "details": "Misión previa directa a Coffee Break.",
       "reward": "Desbloquea Coffee Break",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 55
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Breakfast_Run_Walkthrough",
+      "order": 55,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-016",
@@ -1300,9 +1511,12 @@ window.GTAVI_DATA = {
       "tactical": "HITO CLAVE: desbloquea el cambio libre entre Jason y Lucía (mantén Derecha en cruceta) y abre el sistema de robos (ver pestaña Robos y Dinero).",
       "details": "Misión bisagra de la campaña: desde aquí puedes alternar libremente entre protagonistas incluso en atracos (para transferir Stash Bags) y hacer cajeros remolcables / joyerías sobre la marcha.",
       "reward": "Cambio libre Jason/Lucía + Robos desbloqueados",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies",
+      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=towable-atm",
       "guideUrl": "https://www.ign.com/wikis/gta-6/Robbery_Guide",
-      "order": 56
+      "order": 56,
+      "mapPins": [],
+      "mapPinLabel": "Cajeros remolcables (GTABase)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=towable-atm"
     },
     {
       "id": "c2-017",
@@ -1319,9 +1533,11 @@ window.GTAVI_DATA = {
       "tactical": "Al recoger tu equipo junto al coche patrulla, saquea el lado derecho del maletero para llevarte esta escopeta policial única.",
       "details": "Vía alternativa documentada por GameSpot: entregarte voluntariamente por delito menor, escapar de la jaula policial y abrir la parte trasera de la furgoneta patrulla.",
       "reward": "Escopeta única CPD Moreland 850",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "",
       "guideUrl": "https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/",
-      "order": 57
+      "order": 57,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-018",
@@ -1338,11 +1554,14 @@ window.GTAVI_DATA = {
       "tactical": "PRIORIDAD #1 (+Salud, +Resistencia y +Concentración). Ve SOLO tras medianoche (~2:00 AM) al desvío al oeste del Starlet Motel hasta ver un coche vacío con luces parpadeantes.",
       "details": "1) Sigue el rastro de ropa al bosque, ayuda a la mujer y vuelve al coche para ser abducido. 2) Duerme con el mismo personaje para ver el código único del teclado y el puzle de luces. 3) Asalta la base con torre de radio en Mariana County al sur de Hamlet, repite el puzle, coge la leche y saca al alienígena. (Discrepancia: llevar compañero en Parte 3 podría beneficiar o no a ambos).",
       "reward": "+Salud, +Resistencia y +Concentración permanentes + Trofeo",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/permanent-stat-boosts/",
       "upgradeNum": "1",
       "dualChar": true,
-      "order": 58
+      "order": 58,
+      "mapPins": [],
+      "mapPinLabel": "Secretos / OVNI (GTABase)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
     },
     {
       "id": "c2-019",
@@ -1359,11 +1578,17 @@ window.GTAVI_DATA = {
       "tactical": "Ve SOLO entre 22:00 y 04:00 al garaje rojo abierto, elige respuestas amistosas, mira el fuego (apuntar) y vence a Satán. ¡Recoge la escopeta junto al trono antes de irte!",
       "details": "Justo al norte del escondite de Kolt & Associates. En el combate infernal (escopeta ilimitada) elimina cabras y demonios explosivos hasta que la barra negra de Satán pase a rojo. Otorga +Salud máxima permanente, camiseta, tatuaje y escopeta Hellspawn Comshot 12.",
       "reward": "+Salud máxima permanente + Escopeta Hellspawn Comshot 12",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099358,1099483",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/permanent-stat-boosts/",
       "upgradeNum": "2",
       "dualChar": true,
-      "order": 59
+      "order": 59,
+      "mapPins": [
+        1099358,
+        1099483
+      ],
+      "mapPinLabel": "Circles of Hell + Hellspawn Comshot 12",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c2-020",
@@ -1380,11 +1605,13 @@ window.GTAVI_DATA = {
       "tactical": "Conduce SOLO al este de Port Gellhorn buscando disparos con Modo Focus, practica con el Duke 556 y GANA la apuesta de $250 al abrirse la jaula.",
       "details": "Otorga +Concentración máxima permanente al protagonista que gana la apuesta.",
       "reward": "+Concentración máxima permanente + apuesta",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/permanent-stat-boosts/",
       "upgradeNum": "6",
       "dualChar": true,
-      "order": 60
+      "order": 60,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-021",
@@ -1401,11 +1628,41 @@ window.GTAVI_DATA = {
       "tactical": "Saca oro en todos los circuitos de ambas galerías (Market Range Beginner sube Focus a nivel 4 muy rápido) y medita 2 veces en cada punto con cada personaje.",
       "details": "Concentración (Focus) se conserva estable sin decaer (a diferencia de Fuerza/Cardio en gimnasio) y suma por recinto y protagonista.",
       "reward": "+Concentración permanente acumulable",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089580,1089581,1089582,1089583,1089584,1089585,1089586,1089587,1089588,1089589,1089590,1089591,1089592,1089593,1089594,1097629,1097630,1097631,1097632,1097633,1097634,1097635,1097636,1097637,1097638,1097659",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/permanent-stat-boosts/",
       "upgradeNum": "+",
       "dualChar": true,
-      "order": 61
+      "order": 61,
+      "mapPins": [
+        1089580,
+        1089581,
+        1089582,
+        1089583,
+        1089584,
+        1089585,
+        1089586,
+        1089587,
+        1089588,
+        1089589,
+        1089590,
+        1089591,
+        1089592,
+        1089593,
+        1089594,
+        1097629,
+        1097630,
+        1097631,
+        1097632,
+        1097633,
+        1097634,
+        1097635,
+        1097636,
+        1097637,
+        1097638,
+        1097659
+      ],
+      "mapPinLabel": "15 Galerías de tiro + 11 Meditación",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=shooting-range"
     },
     {
       "id": "c2-022",
@@ -1422,9 +1679,15 @@ window.GTAVI_DATA = {
       "tactical": "Usa Modo Focus piso por piso y sube al último nivel pasado el cuarto de la caja fuerte para recoger la SMG silenciada.",
       "details": "Una de las operaciones más rentables del Cap. 2 en Port Gellhorn.",
       "reward": "SMG silenciada Scrapper VF5C + caja fuerte",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091957,1099389",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 62
+      "order": 62,
+      "mapPins": [
+        1091957,
+        1099389
+      ],
+      "mapPinLabel": "La Cascara Motel + Scrapper VF5C",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c2-023",
@@ -1441,9 +1704,15 @@ window.GTAVI_DATA = {
       "tactical": "Limpia el motel en la misma zona de Port Gellhorn para conseguir el francotirador único.",
       "details": "Operación ilegal del Cap. 2 con rifle de francotirador único.",
       "reward": "Francotirador Kingfishers Laird 350",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091953,1099365",
       "guideUrl": "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/",
-      "order": 63
+      "order": 63,
+      "mapPins": [
+        1091953,
+        1099365
+      ],
+      "mapPinLabel": "Manatee Motel + Kingfishers Laird 350",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c2-024",
@@ -1460,9 +1729,14 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE CAP. 2: recoge las 3 cartas (baño recepción, nevera cafetería, lavadora lavandería), los 2 libros y las 4 bolsas de cristal de la Habitación 8.",
       "details": "Cartas de Vicki, Victor Maravilla y Bryson Powers + libros Help Me Help You Help Me y Children of Wizard Wang + robo de Room 8.",
       "reward": "3 cromos + 2 libros + botín Hab. 8",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101565,1101566",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 64
+      "order": 64,
+      "mapPins": [
+        1101565,
+        1101566
+      ],
+      "mapPinLabel": "Starlet Motel (Libros y coleccionables)"
     },
     {
       "id": "c2-025",
@@ -1479,9 +1753,12 @@ window.GTAVI_DATA = {
       "tactical": "Recoge el sombrero de Red Dead Redemption 2 en el puesto de la venta de garaje de Port Gellhorn (mejor asegurarlo en Cap. 2).",
       "details": "Listado en guías de perdibles del Cap. 2 (aunque testimonios indican que puede seguir apareciendo después).",
       "reward": "Sombrero de Arthur Morgan",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
       "guideUrl": "https://www.reddit.com/r/grandtheftauto/comments/1y6ry6u/all_missables_and_points_of_no_return_gta_6/",
-      "order": 65
+      "order": 65,
+      "mapPins": [],
+      "mapPinLabel": "Easter Eggs (GTABase)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
     },
     {
       "id": "c2-026",
@@ -1498,9 +1775,14 @@ window.GTAVI_DATA = {
       "tactical": "Dispara al sofá colgante de un árbol en Tanglewood Lane para derribarlo y siéntate en él.",
       "details": "Secreto rápido en Port Gellhorn que entrega el revólver único Couch Potato Mustang .357.",
       "reward": "Revólver Couch Potato Mustang .357",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099351",
       "guideUrl": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-weapons-list",
-      "order": 66
+      "order": 66,
+      "mapPins": [
+        1099351
+      ],
+      "mapPinLabel": "Couch Potato Mustang .357 (Sofá colgante)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c2-027",
@@ -1517,9 +1799,11 @@ window.GTAVI_DATA = {
       "tactical": "Resuelve las 3 partes de la cadena de Alvan mientras operas en Port Gellhorn.",
       "details": "Cadena secundaria de investigación de desaparecidos en Kelly County.",
       "reward": "Cadena de Alvan completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions",
-      "order": 67
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Gellhorn%27s_Missing_Tourists_Walkthrough_Part_1",
+      "order": 67,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-028",
@@ -1536,9 +1820,11 @@ window.GTAVI_DATA = {
       "tactical": "Actívala con el folleto junto a la oficina del Starlet Motel. CRÍTICO: NO dejes morir a Kyle ni destruyas el avión (reinicia checkpoint al instante si ocurre).",
       "details": "Si ocurre un accidente con Kyle o la avioneta, se corta permanentemente el acceso al Upgrade #5 ($400).",
       "reward": "$400 + desbloquea Hazardous Materials",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades",
-      "order": 68
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough",
+      "order": 68,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-029",
@@ -1555,11 +1841,13 @@ window.GTAVI_DATA = {
       "tactical": "Lleva la furgoneta de químicos desde FarmFix y COME LA FRESA MUTADA AL INSTANTE (no la rechaces o puede desaparecer del granero).",
       "details": "Upgrade permanente #5 (+Resistencia máxima para el personaje líder) + $1,000–$1,250.",
       "reward": "+Resistencia máxima permanente + $1,000–$1,250",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades",
       "upgradeNum": "5",
       "dualChar": false,
-      "order": 69
+      "order": 69,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-030",
@@ -1576,9 +1864,14 @@ window.GTAVI_DATA = {
       "tactical": "Bajando de McKittrick Farm, visita a Bret Vogel para desbloquear la caza y recoger el rifle gratis.",
       "details": "Desbloquea el sistema de caza y entrega el rifle único Killtelligence SM-69.",
       "reward": "Caza desbloqueada + Rifle Killtelligence SM-69",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090291",
       "guideUrl": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
-      "order": 70
+      "order": 70,
+      "mapPins": [
+        1090291
+      ],
+      "mapPinLabel": "Killtelligence Provisions (Bret Vogel)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c2-031",
@@ -1595,9 +1888,11 @@ window.GTAVI_DATA = {
       "tactical": "Completa las 3 misiones de Kirk en Grassrivers para llevarte su rifle de cerrojo único.",
       "details": "Secuencia: Skunk Apeology 101 → Search for Tree Effigies → Advanced Skunk Apeonomics. Recompensa: rifle único Mr. Mangrove Laird Bolt-Action.",
       "reward": "Rifle Mr. Mangrove Laird Bolt-Action",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
-      "guideUrl": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions",
-      "order": 71
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Skunk_Apeology_101_Walkthrough",
+      "order": 71,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-032",
@@ -1614,9 +1909,15 @@ window.GTAVI_DATA = {
       "tactical": "Limpia el campamento y registra el estuche abierto dentro de una caravana (+3 Key Valuables).",
       "details": "Operación ilegal del Cap. 2 con revólver con mira Kingfishers Akulus y 3 Key Valuables.",
       "reward": "Revólver Kingfishers Akulus + 3 Key Valuables",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091952,1099362",
       "guideUrl": "https://mapmaster.io/games/grand-theft-auto-6/guides/Criminals",
-      "order": 72
+      "order": 72,
+      "mapPins": [
+        1091952,
+        1099362
+      ],
+      "mapPinLabel": "Sunrise RV Park + Kingfishers Akulus",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c2-033",
@@ -1633,9 +1934,16 @@ window.GTAVI_DATA = {
       "tactical": "En el desguace de Hamlet recoge el rifle Marabunta Grande KZ-59; en Industrial Weed Grow limpia Key Valuables, SMG y camioneta.",
       "details": "Dos operaciones del Cap. 2 con armamento garantizado.",
       "reward": "Rifle Marabunta Grande KZ-59 + SMG + Key Valuables",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091960,1099363,1091981",
       "guideUrl": "https://www.u7buy.com/blog/gta-6-unique-weapons/",
-      "order": 73
+      "order": 73,
+      "mapPins": [
+        1091960,
+        1099363,
+        1091981
+      ],
+      "mapPinLabel": "Nova Auto Junkyard (KZ-59) + Industrial Weed Grow",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c2-034",
@@ -1652,9 +1960,20 @@ window.GTAVI_DATA = {
       "tactical": "Haz barrido limpio de Key Valuables cuando pases cerca para el 100%: Backroom Weed Front, Walker Farm, Gas Station Meth Front, June Warehouse, Stash House, Kingpin Bowling y Brooks Boatworks.",
       "details": "Tapaderas del Capítulo 2 listadas por IGN y MapMaster (botín individual exacto no confirmado en fuentes verificadas).",
       "reward": "Dinero, cajas fuertes y progreso 100%",
-      "mapUrl": "https://lostgamer.io/maps/grand-theft-auto-vi/robberies",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091983,1091989,1091984,1091959,1091958,1091956,1091955",
       "guideUrl": "https://mapmaster.io/games/grand-theft-auto-6/guides/Criminals",
-      "order": 74
+      "order": 74,
+      "mapPins": [
+        1091983,
+        1091989,
+        1091984,
+        1091959,
+        1091958,
+        1091956,
+        1091955
+      ],
+      "mapPinLabel": "7 Tapaderas de Kelly County",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c2-035",
@@ -1671,9 +1990,15 @@ window.GTAVI_DATA = {
       "tactical": "Bucea en las profundidades de Selkie Hole (Explorer's Knife) y resuelve el misterio del Faro Embrujado en Little Hardin Island (Cursed Knife).",
       "details": "Dos armas cuerpo a cuerpo únicas de exploración libre accesibles en el Cap. 2.",
       "reward": "Explorer's Knife + Cursed Knife",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099327,1091671",
       "guideUrl": "https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/",
-      "order": 75
+      "order": 75,
+      "mapPins": [
+        1099327,
+        1091671
+      ],
+      "mapPinLabel": "Explorer's Knife (Selkie Hole) + Faro St. Lucia",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c2-036",
@@ -1690,9 +2015,20 @@ window.GTAVI_DATA = {
       "tactical": "Introduce el club de barro y abre las secundarias de Billy (se rematan en el Cap. 3).",
       "details": "Carreras y eventos de barro con Billy en el norte de Kelly County.",
       "reward": "Abre cadena de Billy",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 76
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091755,1091756,1091757,1091758,1091759,1091760,1091761,1091762",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Thrillbillies_Walkthrough",
+      "order": 76,
+      "mapPins": [
+        1091755,
+        1091756,
+        1091757,
+        1091758,
+        1091759,
+        1091760,
+        1091761,
+        1091762
+      ],
+      "mapPinLabel": "Thrillbilly Mud Club (8 pruebas)"
     },
     {
       "id": "c2-037",
@@ -1709,9 +2045,11 @@ window.GTAVI_DATA = {
       "tactical": "Penúltima misión del Cap. 2. Al acabar, realiza el guardado manual en la Ranura 2.",
       "details": "Precede directamente al punto de no retorno de Checking Out.",
       "reward": "Desbloquea Checking Out",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 77
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Afternoon_Delight_Walkthrough",
+      "order": 77,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c2-038",
@@ -1728,10 +2066,15 @@ window.GTAVI_DATA = {
       "tactical": "1) Guarda en RANURA 2. 2) Confirma haber pagado a Linda para recuperar el collar de Lucía. 3) Revisa los 3 cromos y 2 libros del motel y la cadena de Kyle.",
       "details": "Activar la salida en Checking Out cierra el Starlet Motel permanentemente.",
       "reward": "Ranura 2 asegurada + Cap. 2 limpio",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101565,1101566",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
       "saveSlotId": "slot2",
-      "order": 78
+      "order": 78,
+      "mapPins": [
+        1101565,
+        1101566
+      ],
+      "mapPinLabel": "Starlet Motel (Antes de Checking Out)"
     },
     {
       "id": "c2-039",
@@ -1748,10 +2091,14 @@ window.GTAVI_DATA = {
       "tactical": "Cierra el Capítulo 2 y traslada la base definitiva a Vice City.",
       "details": "Punto de no retorno al recoger el maletín y abandonar el Starlet Motel.",
       "reward": "Acceso al Capítulo 3 (Vice City)",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101565",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Checking_Out_Walkthrough",
       "ponrCheckChapter": "ch2",
-      "order": 79
+      "order": 79,
+      "mapPins": [
+        1101565
+      ],
+      "mapPinLabel": "Starlet Motel (Salida a Vice City)"
     },
     {
       "id": "c3-001",
@@ -1768,9 +2115,11 @@ window.GTAVI_DATA = {
       "tactical": "Llegada de Jason y Lucía a su nuevo apartamento en Vice City.",
       "details": "Apertura del Capítulo 3 en Vice City.",
       "reward": "Apartamento de Vice City",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 80
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Welcome_to_Vice_City_Walkthrough",
+      "order": 80,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-002",
@@ -1787,9 +2136,11 @@ window.GTAVI_DATA = {
       "tactical": "Primer encargo individual de Jason con Dre'Quan y Boobie.",
       "details": "Misión principal exclusiva de Jason.",
       "reward": "Contactos Dre'Quan y Boobie",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 81
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Dealer%27s_Choice_Walkthrough",
+      "order": 81,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-003",
@@ -1806,9 +2157,11 @@ window.GTAVI_DATA = {
       "tactical": "Reunión con los Heder en Vice City.",
       "details": "Misión principal de la trama familiar/criminal.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 82
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Meet_the_Heders_Walkthrough",
+      "order": 82,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-004",
@@ -1825,9 +2178,11 @@ window.GTAVI_DATA = {
       "tactical": "DECISIÓN + PERDIBLE: si decides quedarte la estatua, LLAMA A HALIFAX antes de terminar el Cap. 3 para no perder su seguimiento y almacén.",
       "details": "Decisión clave sobre confiar o no en Benedict Halifax. Si conservas la estatua, asegúrate de llamarle antes de The Cartel Heist.",
       "reward": "Encuentro extra y almacén de Halifax",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
-      "order": 83
+      "order": 83,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-005",
@@ -1844,9 +2199,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal individual de Lucía en Vice City.",
       "details": "Encargo personal de Lucía en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 84
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Mami_Knows_Best_Walkthrough",
+      "order": 84,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-006",
@@ -1863,9 +2220,13 @@ window.GTAVI_DATA = {
       "tactical": "Encargo principal con Tyrone en Vice City.",
       "details": "Expansión de contactos en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 85
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090287",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Tyrone_Walkthrough",
+      "order": 85,
+      "mapPins": [
+        1090287
+      ],
+      "mapPinLabel": "Apartamento de Tyrone"
     },
     {
       "id": "c3-007",
@@ -1882,9 +2243,33 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Jason vinculada a los laboratorios de Arena de Gato.",
       "details": "Completa Here, Kitty Kitty y los laboratorios asociados en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 86
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1097639,1097640,1097641,1097642,1097643,1097644,1097645,1097646,1097647,1097648,1097649,1097650,1097651,1097652,1097653,1097654,1097655,1097656,1097657,1097658",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Here,_Kitty_Kitty_Walkthrough",
+      "order": 86,
+      "mapPins": [
+        1097639,
+        1097640,
+        1097641,
+        1097642,
+        1097643,
+        1097644,
+        1097645,
+        1097646,
+        1097647,
+        1097648,
+        1097649,
+        1097650,
+        1097651,
+        1097652,
+        1097653,
+        1097654,
+        1097655,
+        1097656,
+        1097657,
+        1097658
+      ],
+      "mapPinLabel": "20 Laboratorios Kitty Litter",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=kitty-litter-lab"
     },
     {
       "id": "c3-008",
@@ -1901,9 +2286,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Jason con Boobie.",
       "details": "Relación de trabajo con Boobie en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 87
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Boobie_Time_Walkthrough",
+      "order": 87,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-009",
@@ -1920,9 +2307,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Lucía en Vice City.",
       "details": "Encargo de transporte/vehículos con Lucía.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 88
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Car_Service_Walkthrough",
+      "order": 88,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-010",
@@ -1939,9 +2328,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal junto a Real Dimez en Vice City.",
       "details": "Avance de la trama musical/criminal en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 89
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Top_Billing_Walkthrough",
+      "order": 89,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-011",
@@ -1958,9 +2349,13 @@ window.GTAVI_DATA = {
       "tactical": "Completa los trabajos de joyerías de Yasmani. Al acabar, prioriza la carrera contrarreloj de Yago Jiménez.",
       "details": "Misión principal de joyerías en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 90
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090286",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Yasmani%27s_Jewelry_Jobs_Walkthrough",
+      "order": 90,
+      "mapPins": [
+        1090286
+      ],
+      "mapPinLabel": "Tienda de Yasmani"
     },
     {
       "id": "c3-012",
@@ -1977,9 +2372,14 @@ window.GTAVI_DATA = {
       "tactical": "Participa en cualquier carrera callejera de Vice City y completa Bumper to Bumper con Jason para activar el reloj de arena.",
       "details": "Primeros pasos de la cadena perdible de Yago Jiménez.",
       "reward": "Activa Race Against Yago",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
-      "order": 91
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091721",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/See_You_Again_Walkthrough",
+      "order": 91,
+      "mapPins": [
+        1091721
+      ],
+      "mapPinLabel": "Introducción de carreras",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=race"
     },
     {
       "id": "c3-013",
@@ -1996,9 +2396,11 @@ window.GTAVI_DATA = {
       "tactical": "RELOJ DE ARENA PRIORITARIO: hazla en cuanto aparezca el icono (~$3,800). Si la omites pierdes para siempre Brother to Brother y el coche gratuito.",
       "details": "Cierre contrarreloj de la cadena de Yago Jiménez en el Capítulo 3.",
       "reward": "~$3,800 + Coche gratuito",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
-      "order": 92
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Brother_to_Brother_Walkthrough",
+      "order": 92,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-014",
@@ -2015,11 +2417,17 @@ window.GTAVI_DATA = {
       "tactical": "Ve DE DÍA al parque Joe S. Russo Memorial, habla con José Bermúdez, descifra los búnkeres #1 y #2 y completa la sala de lavado de cerebro.",
       "details": "Upgrade permanente #7 (+Concentración máxima permanente). Otorga además un tanque Rhino gratuito que reaparece, tatuaje y armas únicas incluida la pistola Brainwasher 1922.",
       "reward": "+Concentración permanente + Tanque + Brainwasher 1922",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099326,1099336",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/presidents-bunker/",
       "upgradeNum": "7",
       "dualChar": true,
-      "order": 93
+      "order": 93,
+      "mapPins": [
+        1099326,
+        1099336
+      ],
+      "mapPinLabel": "Búnker Secreto (Cold War 556 + Pistola)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-015",
@@ -2036,9 +2444,15 @@ window.GTAVI_DATA = {
       "tactical": "Sube al piso superior de la oficina (junto a la puerta) por la Quarter Mile ES9, abre la caja fuerte de código fijo y revisa el contenedor junto a la verja.",
       "details": "Mejor pistola silenciada del juego + caja fuerte de código fijo + coche rápido sin rastreador.",
       "reward": "Quarter Mile ES9 (silenciada) + coche sin rastreador",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091985,1099376",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 94
+      "order": 94,
+      "mapPins": [
+        1091985,
+        1099376
+      ],
+      "mapPinLabel": "Chatfield Storage + Quarter Mile ES9",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-016",
@@ -2055,9 +2469,15 @@ window.GTAVI_DATA = {
       "tactical": "Despeja la casa principal y sube al último piso por el rifle silenciado; fuera te espera un Kamacho blindado sin rastreador.",
       "details": "Recompensa táctica élite del Cap. 3.",
       "reward": "Rifle silenciado La Polilla Negra VF-G1 + Kamacho blindado",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091963,1099366",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 95
+      "order": 95,
+      "mapPins": [
+        1091963,
+        1099366
+      ],
+      "mapPinLabel": "Watson Bay Safehouse + La Polilla Negra VF-G1",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-017",
@@ -2074,9 +2494,15 @@ window.GTAVI_DATA = {
       "tactical": "Brecha la valla, entra al edificio central Palmer Fisheries por las escaleras rojas y sube al primer piso.",
       "details": "Alberga el rifle dorado La Polilla Negra KZ-59 y Key Valuables.",
       "reward": "Rifle dorado La Polilla Negra KZ-59 + Key Valuables",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091962,1099367",
       "guideUrl": "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/",
-      "order": 96
+      "order": 96,
+      "mapPins": [
+        1091962,
+        1099367
+      ],
+      "mapPinLabel": "Palmer Fishing Warehouse + KZ-59 Dorada",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-018",
@@ -2093,9 +2519,14 @@ window.GTAVI_DATA = {
       "tactical": "Acude entre las 12:00 y las 13:00 a la habitación superior del Sunlite Motel en Ocean Beach.",
       "details": "Franja horaria fija de mediodía (no perdible). Entrega la SMG silenciada Little Friend W-10.",
       "reward": "SMG silenciada Little Friend W-10",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099353",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 97
+      "order": 97,
+      "mapPins": [
+        1099353
+      ],
+      "mapPinLabel": "Sunlite Motel — Little Friend W-10 (Scarface)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-019",
@@ -2112,9 +2543,14 @@ window.GTAVI_DATA = {
       "tactical": "Acude obligatoriamente con LUCÍA al conducto de ventilación del tejado junto al Payday Loans de Little Cuba (Jason desconoce su paradero).",
       "details": "Arma oculta única de Lucía en Little Cuba.",
       "reward": "Pistola Low Point Nipper .38",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090141",
       "guideUrl": "https://www.u7buy.com/blog/gta-6-unique-weapons/",
-      "order": 98
+      "order": 98,
+      "mapPins": [
+        1090141
+      ],
+      "mapPinLabel": "Payday Loans Little Cuba (Tejado · Solo Lucía)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-020",
@@ -2131,9 +2567,11 @@ window.GTAVI_DATA = {
       "tactical": "ENCUENTRO ÚNICO PERDIBLE (noche en Bayside): llega antes de que la policía dispare al zorro y elige la recompensa de arma.",
       "details": "Solo ocurre una vez; si intervienes a tiempo consigues la SMG única Furry DW-9.",
       "reward": "SMG única Furry DW-9",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 99
+      "order": 99,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-021",
@@ -2150,9 +2588,11 @@ window.GTAVI_DATA = {
       "tactical": "Primer encuentro y encargo con Raúl en Vice City.",
       "details": "Abre la línea principal del atraco al banco con Raúl.",
       "reward": "Contacto: Raúl",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 100
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/First_Impressions_Walkthrough",
+      "order": 100,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-022",
@@ -2169,9 +2609,11 @@ window.GTAVI_DATA = {
       "tactical": "Desbloquea el Key Cloner para robar vehículos de alta gama sin activar alarmas.",
       "details": "Herramienta clave del Capítulo 3.",
       "reward": "Key Cloner desbloqueado",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 101
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Clonin%27_Keys,_Makin%27_Gs_Walkthrough",
+      "order": 101,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-023",
@@ -2188,9 +2630,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal con Karim / Raúl en Vice City.",
       "details": "Avance del equipo de Raúl.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 102
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Crosstown_Traffic_Walkthrough",
+      "order": 102,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-024",
@@ -2207,9 +2651,11 @@ window.GTAVI_DATA = {
       "tactical": "Conoces al resto del equipo de Raúl para el atraco.",
       "details": "Preparación principal en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 103
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Credit_Check_Walkthrough",
+      "order": 103,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-025",
@@ -2226,9 +2672,14 @@ window.GTAVI_DATA = {
       "tactical": "Roba el superdeportivo Zorrusso para Randy (abre la secundaria Randy's Wish List).",
       "details": "Misión de robo de vehículo de lujo en Vice City.",
       "reward": "Desbloquea Randy's Wish List",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 104
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091163,1090284",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Zorrusso",
+      "order": 104,
+      "mapPins": [
+        1091163,
+        1090284
+      ],
+      "mapPinLabel": "Granforma Zorrusso + Concesionario Randy"
     },
     {
       "id": "c3-026",
@@ -2245,9 +2696,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Jason junto a Dre'Quan.",
       "details": "Avance paralelo en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 105
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Ride_or_Die_Walkthrough",
+      "order": 105,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-027",
@@ -2264,9 +2717,11 @@ window.GTAVI_DATA = {
       "tactical": "Reconocimiento del banco objetivo del Capítulo 3.",
       "details": "Planificación principal del golpe bancario.",
       "reward": "Plan del banco",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 106
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Sinfrontera_National_Bank_Walkthrough",
+      "order": 106,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-028",
@@ -2283,9 +2738,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión preparatoria sobre los sistemas de seguridad del banco.",
       "details": "Avance hacia el golpe al cártel.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 107
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Security_Expert_Walkthrough",
+      "order": 107,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-029",
@@ -2302,9 +2759,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal del tramo medio del Capítulo 3.",
       "details": "Avance de historia en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 108
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Caught_Slipping_Walkthrough",
+      "order": 108,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-030",
@@ -2321,9 +2780,11 @@ window.GTAVI_DATA = {
       "tactical": "Recuperación de material clave en Vice City.",
       "details": "Avance de historia en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 109
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Company_Property_Walkthrough",
+      "order": 109,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-031",
@@ -2340,9 +2801,11 @@ window.GTAVI_DATA = {
       "tactical": "Completar esta misión desbloquea automáticamente el bate único Bae-Luxe's Bat.",
       "details": "Misión principal del Cap. 3 con arma cuerpo a cuerpo única.",
       "reward": "Bate único Bae-Luxe's Bat",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 110
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Cooties_Walkthrough",
+      "order": 110,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-032",
@@ -2359,9 +2822,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Lucía previa a El eslabón perdido.",
       "details": "Preparación con Lucía en Vice City.",
       "reward": "Desbloquea The Missing Link",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 111
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/South_Leonida_Real_Estate_Walkthrough",
+      "order": 111,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-033",
@@ -2378,9 +2843,11 @@ window.GTAVI_DATA = {
       "tactical": "ARMA PERDIBLE: cuando estalle el tiroteo, VUELVE a la sala de fotos donde encontraste a Monty y recoge del suelo Monty's 1992 Pistol antes de irte.",
       "details": "Decisión clave (matar o perdonar a Monty). Desbloquea botín extra en la bóveda del banco.",
       "reward": "Pistola única Monty's 1992 Pistol",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
-      "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
-      "order": 112
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/The_Missing_Link_Walkthrough",
+      "order": 112,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-034",
@@ -2397,9 +2864,11 @@ window.GTAVI_DATA = {
       "tactical": "NO TE RINDAS: supera los 3 minijuegos de la caja fuerte de prácticas de Nicole con Lucía aunque falles; da la pistola de mayor daño del juego.",
       "details": "Decisión clave (participar o no). Gil's Kalinga .50 abate de un disparo a la mayoría de enemigos sin blindaje.",
       "reward": "Pistola élite Gil's Kalinga .50",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
-      "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
-      "order": 113
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
+      "order": 113,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-035",
@@ -2416,9 +2885,11 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE CRÍTICO: descifra el portátil de Boobie en tu apartamento y saca el coche del garaje de Del Rio Boulevard ANTES de The Cartel Heist.",
       "details": "Tras iniciar The Cartel Heist el garaje deja de abrirse para siempre aunque tengas el código.",
       "reward": "Pfister Growler rosa único",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
-      "order": 114
+      "order": 114,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-036",
@@ -2435,9 +2906,11 @@ window.GTAVI_DATA = {
       "tactical": "Tras comprar casa con Lucía en Bellville, completa toda la cadena de Andy hasta Puff Puff Pass.",
       "details": "Cadena secundaria recomendada en el Capítulo 3.",
       "reward": "Cadena de Andy completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions",
-      "order": 115
+      "order": 115,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-037",
@@ -2454,9 +2927,11 @@ window.GTAVI_DATA = {
       "tactical": "Completa las misiones de acrobacias de Papa Audacity en el sur de Ocean Beach.",
       "details": "Cadena secundaria de acrobacias en el extremo sur de Ocean Beach.",
       "reward": "Cadena de Papa Audacity completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions",
-      "order": 116
+      "order": 116,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-038",
@@ -2473,9 +2948,31 @@ window.GTAVI_DATA = {
       "tactical": "Remata Billy (Mall Rats, The Impaler, Hometown Heroes), Manifestantes (sur VCIA), los vehículos de Randy's Wish List y Dodos Rising.",
       "details": "Bloque de secundarias no perdibles ideales para rematar en el tramo libre del Capítulo 3.",
       "reward": "Secundarias Cap. 3 completadas",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090284,1091163,1091164,1091165,1091166,1091167,1091168,1091169,1091170,1091171,1091755,1091756,1091757,1091758,1091759,1091760,1091761,1091762",
       "guideUrl": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions",
-      "order": 117
+      "order": 117,
+      "mapPins": [
+        1090284,
+        1091163,
+        1091164,
+        1091165,
+        1091166,
+        1091167,
+        1091168,
+        1091169,
+        1091170,
+        1091171,
+        1091755,
+        1091756,
+        1091757,
+        1091758,
+        1091759,
+        1091760,
+        1091761,
+        1091762
+      ],
+      "mapPinLabel": "Randy's Wish List (9 coches) + Mud Club",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=vehicle-request"
     },
     {
       "id": "c3-039",
@@ -2492,9 +2989,15 @@ window.GTAVI_DATA = {
       "tactical": "Escala el contenedor trasero al tejado y baja por la ventana abierta (cuidado con el perro) para llevarte escopeta, ~$5,000 y un Gauntlet sin rastreador.",
       "details": "Entrega la escopeta Final Chapter Shortstraw, ~$5,000 de caja fuerte, cristal y el Bravado Devil's Rope Gauntlet sin rastreador ($19,665 venta / $8,500 registro).",
       "reward": "Final Chapter Shortstraw + ~$5,000 + Gauntlet",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091964,1099384",
       "guideUrl": "https://www.gtaboom.com/gta-6-hog-stars-garage-robbery-1f9d",
-      "order": 118
+      "order": 118,
+      "mapPins": [
+        1091964,
+        1099384
+      ],
+      "mapPinLabel": "Hog Stars Garage + Final Chapter Shortstraw",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c3-040",
@@ -2511,9 +3014,17 @@ window.GTAVI_DATA = {
       "tactical": "En Farm Fix entra por la claraboya del tejado (escopeta Throttler Verro); en Biker's Hideout revisa la oficina del bar (revólver Ride Free H&L .38).",
       "details": "Dos escondites de bandas cercanos a Ambrosia para barrer en el mismo viaje que Hog Stars.",
       "reward": "Escopeta Throttler Verro + Revólver Ride Free H&L .38",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091966,1099386,1091967,1099385",
       "guideUrl": "https://www.u7buy.com/blog/gta-6-unique-weapons/",
-      "order": 119
+      "order": 119,
+      "mapPins": [
+        1091966,
+        1099386,
+        1091967,
+        1099385
+      ],
+      "mapPinLabel": "Farm Fix Meth Lab + Biker Hideout (2 armas)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c3-041",
@@ -2530,9 +3041,17 @@ window.GTAVI_DATA = {
       "tactical": "En Vespucci despeja el ala este (sala de las dos cajas fuertes → rifle + blindaje); en los muelles limpia el almacén (caja fuerte fija + rifle GRX 556).",
       "details": "Dos operaciones de alto botín en Vice City. También están en la zona Cigar Import Front, Carter Mining Boathouse, Weed Grow, Slator Towing Inc y Bang For Your Buck.",
       "reward": "Kingpin Heathen + GRX 556 + placa de blindaje",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091980,1099378,1091982,1099379",
       "guideUrl": "https://mapmaster.io/games/grand-theft-auto-6/guides/Criminals",
-      "order": 120
+      "order": 120,
+      "mapPins": [
+        1091980,
+        1099378,
+        1091982,
+        1099379
+      ],
+      "mapPinLabel": "Vespucci Mansion + Leonida Carrier (2 armas)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c3-042",
@@ -2549,9 +3068,19 @@ window.GTAVI_DATA = {
       "tactical": "La Perle: entra agachado por puerta trasera (SMG silenciada). Balsero: elevador de tijera al tejado (SMG silenciada + pizarra con códigos Guardia). Little Cuba: trampilla tejado (The Guardian ES18).",
       "details": "Tres sedes cercanas con dos SMGs silenciadas y la pistola The Guardian ES18.",
       "reward": "Chromium W-10 + Guardia Brothers VF5 + The Guardian ES18",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091968,1099381,1091977,1099374,1091976,1099372",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 121
+      "order": 121,
+      "mapPins": [
+        1091968,
+        1099381,
+        1091977,
+        1099374,
+        1091976,
+        1099372
+      ],
+      "mapPinLabel": "La Perle + Saber Shipping (3 armas)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c3-043",
@@ -2568,9 +3097,25 @@ window.GTAVI_DATA = {
       "tactical": "Limpia las 6 sedes de Guardia, PTT Youngin$ y San4San para coleccionar sus 6 armas exclusivas.",
       "details": "Casa Guardia (Guardia Brothers FRA), Kamar Devon Community Center (PTT Youngin$ K17), Illegal Goods Store (Eris Fresh DSG), Parlor Apartments (San4San Gorse 425), Sound4Sound Studio (San4San K17) y Janjak's Garage (San4San KZ-59).",
       "reward": "6 armas únicas de bandas de Vice City",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091978,1099373,1091973,1099369,1091975,1099370,1091971,1099375,1091970,1099382,1091969,1099380",
       "guideUrl": "https://www.u7buy.com/blog/gta-6-unique-weapons/",
-      "order": 122
+      "order": 122,
+      "mapPins": [
+        1091978,
+        1099373,
+        1091973,
+        1099369,
+        1091975,
+        1099370,
+        1091971,
+        1099375,
+        1091970,
+        1099382,
+        1091969,
+        1099380
+      ],
+      "mapPinLabel": "6 Sedes de Bandas VC + 6 Armas Únicas",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c3-044",
@@ -2587,9 +3132,22 @@ window.GTAVI_DATA = {
       "tactical": "Con la herramienta de corte del Cap. 3 ya puedes recoger Copperheads W-14 (NE Lummox) y barrer los escondites de Balsero, Tequesta, Outlaw's Cabin y Pelican Valley.",
       "details": "Black Eagle Import M306 TMR (almacén junto a Black Eagle Ammu-Nation en Balsero), Cockroach Xtreme 556 + lanzagranadas (garaje Sunrise Motel Tequesta tras papel higiénico), Copperheads W-14 (contenedor naranja Scoop NE Lummox), Martha's 1922 + Lyle's H&L .38 (Outlaw's Cabin → Bonanza), Swamp Bait Akulus + Cruel Huntsman's SM-69 (cabaña Pelican Valley), Deadringer 1922 + Money Bag 1922 (caravana NO East Lummox; cierra puerta desde dentro).",
       "reward": "8 armas legendarias + lanzagranadas",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099357,1099324,1099325,1099342,1099341,1099347,1099356,1099339,1099338",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 123
+      "order": 123,
+      "mapPins": [
+        1099357,
+        1099324,
+        1099325,
+        1099342,
+        1099341,
+        1099347,
+        1099356,
+        1099339,
+        1099338
+      ],
+      "mapPinLabel": "Pack de 9 pines de armas ocultas",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c3-045",
@@ -2606,9 +3164,11 @@ window.GTAVI_DATA = {
       "tactical": "Penúltima preparación antes del atraco final del capítulo.",
       "details": "Preparación de explosivos para el golpe al banco.",
       "reward": "Avance al golpe",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 124
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Hidden_Charges_Walkthrough",
+      "order": 124,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-046",
@@ -2625,9 +3185,11 @@ window.GTAVI_DATA = {
       "tactical": "Última misión preparatoria antes del guardado manual de la Ranura 3.",
       "details": "Completa los preparativos del Sinfrontera National Bank.",
       "reward": "Desbloquea The Cartel Heist",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 125
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Bricked_Up_Walkthrough",
+      "order": 125,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-047",
@@ -2644,10 +3206,12 @@ window.GTAVI_DATA = {
       "tactical": "1) Guarda en RANURA 3. 2) Confirma haber sacado el Pfister Growler rosa (portátil Boobie). 3) Confirma Yago cerrado y llamada a Halifax hecha.",
       "details": "Tras iniciar The Cartel Heist el garaje de Del Rio Boulevard queda sellado permanentemente.",
       "reward": "Ranura 3 asegurada + Cap. 3 limpio",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
       "saveSlotId": "slot3",
-      "order": 126
+      "order": 126,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c3-048",
@@ -2664,10 +3228,12 @@ window.GTAVI_DATA = {
       "tactical": "Gran atraco de cierre del Capítulo 3. Saquea rápido y limpio la bóveda para evitar el desenlace ruidoso y maximizar botín.",
       "details": "Misión final del Capítulo 3 en el Sinfrontera National Bank. Abre el Capítulo 4 en Ocean Beach.",
       "reward": "Gran botín + Acceso al Capítulo 4",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/The_Cartel_Heist_Walkthrough",
       "ponrCheckChapter": "ch3",
-      "order": 127
+      "order": 127,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-001",
@@ -2684,9 +3250,13 @@ window.GTAVI_DATA = {
       "tactical": "Instalación en el nuevo refugio del Y Hotel en Ocean Beach.",
       "details": "Inicio del Capítulo 4 en Ocean Beach.",
       "reward": "Refugio: Y Hotel",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 128
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089602",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Ocean_Beach_Walkthrough",
+      "order": 128,
+      "mapPins": [
+        1089602
+      ],
+      "mapPinLabel": "Y Hotel (Ocean Beach)"
     },
     {
       "id": "c4-002",
@@ -2703,9 +3273,11 @@ window.GTAVI_DATA = {
       "tactical": "Segunda misión de establecimiento en Ocean Beach.",
       "details": "Avance inicial del Capítulo 4.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 129
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Another_Life_Walkthrough",
+      "order": 129,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-003",
@@ -2722,9 +3294,13 @@ window.GTAVI_DATA = {
       "tactical": "INTERACCIÓN PERDIBLE: habla con Eddie Acosta en la barra de la piscina para conseguir su número y desbloquear su fiesta opcional.",
       "details": "Figura como opcional/perdible en GTABase. Sin su número pierdes Attend Eddie Acosta's Party en Heathcliff Heights.",
       "reward": "Desbloquea invitación de Eddie Acosta",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.gtabase.com/gta-6/missions/",
-      "order": 130
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089602",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough",
+      "order": 130,
+      "mapPins": [
+        1089602
+      ],
+      "mapPinLabel": "Y Hotel (Piscina · Eddie Acosta)"
     },
     {
       "id": "c4-004",
@@ -2741,9 +3317,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal del tramo inicial del Capítulo 4.",
       "details": "Encargo vehicular en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 131
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Company_Cars_Walkthrough",
+      "order": 131,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-005",
@@ -2760,9 +3338,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal en Vice City.",
       "details": "Avance de la trama legal y contactos del Cap. 4.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 132
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Lawyer_Up_Walkthrough",
+      "order": 132,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-006",
@@ -2779,9 +3359,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal nocturna en Vice City.",
       "details": "Avance de historia en Ocean Beach / Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 133
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Party_Hard_Walkthrough",
+      "order": 133,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-007",
@@ -2798,9 +3380,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal previa a Dispara la cámara.",
       "details": "Avance de historia en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 134
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Heavy_Lifting_Walkthrough",
+      "order": 134,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-008",
@@ -2817,9 +3401,11 @@ window.GTAVI_DATA = {
       "tactical": "Al completarla recibes automáticamente las SMGs únicas Bae-Lux's W-10 y Roxy's W-10.",
       "details": "Misión principal del Capítulo 4 con recompensa doble de armas únicas.",
       "reward": "SMGs Bae-Lux's W-10 y Roxy's W-10",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 135
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Photo/Shoot_Walkthrough",
+      "order": 135,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-009",
@@ -2836,11 +3422,24 @@ window.GTAVI_DATA = {
       "tactical": "DECISIÓN ÚNICA PERDIBLE: ACEPTA la inyección de esteroides para elevar el techo de Fuerza de Lucía de 4/5 a 5/5 (más salud máxima). Rechazarla no da ninguna ventaja.",
       "details": "Misión principal exclusiva de Lucía (8.º upgrade permanente según MeowDB). Oportunidad irrepetible.",
       "reward": "Fuerza máxima 5/5 permanente para Lucía",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://meowdb.com/gta6/stat-boosts",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089595,1089596,1089597,1089598,1089599,1089600,1089601,1089602,1089603",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Making_Gainz_Walkthrough",
       "upgradeNum": "8A",
       "dualChar": false,
-      "order": 136
+      "order": 136,
+      "mapPins": [
+        1089595,
+        1089596,
+        1089597,
+        1089598,
+        1089599,
+        1089600,
+        1089601,
+        1089602,
+        1089603
+      ],
+      "mapPinLabel": "Gimnasios de Vice City",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gym"
     },
     {
       "id": "c4-010",
@@ -2857,9 +3456,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal individual de Jason.",
       "details": "Inicio de la bifurcación de encargos paralelos en el Cap. 4.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 137
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Blood_Sweat_and_Gear_Walkthrough",
+      "order": 137,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-011",
@@ -2876,9 +3477,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal de vigilancia/encargo en Vice City.",
       "details": "Tramo central del Capítulo 4.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 138
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough",
+      "order": 138,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-012",
@@ -2895,9 +3498,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Lucía en Vice City.",
       "details": "Avance de la rama de Lucía.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 139
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough",
+      "order": 139,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-013",
@@ -2914,9 +3519,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Lucía en Vice City.",
       "details": "Avance de la rama de Lucía.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 140
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough",
+      "order": 140,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-014",
@@ -2933,9 +3540,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión principal del bloque central del Cap. 4.",
       "details": "Avance de historia en Vice City.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 141
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Dirty_Work_Walkthrough",
+      "order": 141,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-015",
@@ -2952,9 +3561,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Jason en Vice City.",
       "details": "Avance de la rama de Jason.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 142
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Too_Much_Baggage_Walkthrough",
+      "order": 142,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-016",
@@ -2971,9 +3582,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión individual de Jason en Vice City.",
       "details": "Avance de la rama de Jason.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 143
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough",
+      "order": 143,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-017",
@@ -2990,9 +3603,11 @@ window.GTAVI_DATA = {
       "tactical": "Última misión antes del corte de Power Play. FRENA AQUÍ para hacer el bloque contrarreloj obligatorio.",
       "details": "Completa el bloque paralelo antes de Power Play.",
       "reward": "Frena aquí para las contrarreloj",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 144
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Fresh_Evidence_Walkthrough",
+      "order": 144,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-018",
@@ -3009,9 +3624,11 @@ window.GTAVI_DATA = {
       "tactical": "PERDIBLE CONTRARRELOJ: responde al mensaje de Andrea y completa Bad Driver! ANTES de iniciar Power Play (desaparece al lanzarla).",
       "details": "Secundaria contrarreloj de Felipe que expira en cuanto arrancas Power Play.",
       "reward": "Secundaria perdible completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 145
+      "order": 145,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-019",
@@ -3028,9 +3645,11 @@ window.GTAVI_DATA = {
       "tactical": "RELOJ DE ARENA: complétala inmediatamente en cuanto se active antes de aceptar nuevas misiones principales.",
       "details": "Encargo contrarreloj perdible del Capítulo 4.",
       "reward": "Secundaria perdible completada",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 146
+      "order": 146,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-020",
@@ -3047,9 +3666,13 @@ window.GTAVI_DATA = {
       "tactical": "ARMA PERDIBLE: durante Passing the Torch registra la trastienda del hangar en Sundown Private Airfield para recoger el rifle Pilot Pete's KZ-59.",
       "details": "Cadena aérea de 5 entregas contrarreloj muy bien pagadas (Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out).",
       "reward": "Rifle único Pilot Pete's KZ-59 + altos pagos",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090298",
       "guideUrl": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-      "order": 147
+      "order": 147,
+      "mapPins": [
+        1090298
+      ],
+      "mapPinLabel": "Pilot Pete (Sundown Private Airfield)"
     },
     {
       "id": "c4-021",
@@ -3066,9 +3689,11 @@ window.GTAVI_DATA = {
       "tactical": "Si conseguiste su número en Pool Day, acude a su fiesta en Heathcliff Heights antes de cerrar el capítulo.",
       "details": "Evento opcional perdible del Capítulo 4.",
       "reward": "Evento opcional completado",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://www.gtabase.com/gta-6/missions/",
-      "order": 148
+      "order": 148,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-022",
@@ -3085,9 +3710,16 @@ window.GTAVI_DATA = {
       "tactical": "Despeja la trastienda del salón Gabriel Wexler para sacar los Key Valuables y la pistola única.",
       "details": "Operación ilegal adscrita al Capítulo 4 por IGN.",
       "reward": "Pistola Zodiac Nipper .38 + Key Valuables",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091991,1099377,1091284",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 149
+      "order": 149,
+      "mapPins": [
+        1091991,
+        1099377,
+        1091284
+      ],
+      "mapPinLabel": "Ocean Beach Lab + Zodiac Nipper .38",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
     },
     {
       "id": "c4-023",
@@ -3104,9 +3736,16 @@ window.GTAVI_DATA = {
       "tactical": "Recoge los 3 rifles avanzados de azotea: Internal Affairs FF-SR (azotea Crimson Palms tras el encuentro vespertino en parking de Washington Beach), FIB SM-69 e IAA SMS-01.",
       "details": "Tres rifles de francotirador de alto rendimiento desbloqueados en la zona de Washington Beach / Aichi Condominiums.",
       "reward": "3 rifles de francotirador únicos",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099350,1099349,1099348",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 150
+      "order": 150,
+      "mapPins": [
+        1099350,
+        1099349,
+        1099348
+      ],
+      "mapPinLabel": "3 Francotiradores en azoteas (FF-SR, SM-69, IAA)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c4-024",
@@ -3123,9 +3762,11 @@ window.GTAVI_DATA = {
       "tactical": "Solo iníciala cuando Bad Driver! ya esté completada.",
       "details": "Inicio de la ofensiva previa al atraco al aeropuerto.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 151
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Power_Play_Walkthrough",
+      "order": 151,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-025",
@@ -3142,9 +3783,11 @@ window.GTAVI_DATA = {
       "tactical": "Incluye decisión clave sobre Gustavo (perdonar o matar).",
       "details": "Misión principal del tramo final del Cap. 4.",
       "reward": "Avance de historia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 152
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Child%27s_Play_Walkthrough",
+      "order": 152,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-026",
@@ -3161,9 +3804,14 @@ window.GTAVI_DATA = {
       "tactical": "ARMA PERDIBLE: elige «Stay in the Club» tras la confrontación en Club VYB para recoger la pistola única DWNPLY's K17.",
       "details": "Incluye elección de VIPs y decisión en Club VYB que da acceso a la pistola única.",
       "reward": "Pistola única DWNPLY's K17",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
-      "guideUrl": "https://conquestcapped.com/guides/gta-6/best-weapons/",
-      "order": 153
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1096694",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Headliners_Walkthrough",
+      "order": 153,
+      "mapPins": [
+        1096694
+      ],
+      "mapPinLabel": "Club VYB (Vice City)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c4-027",
@@ -3180,9 +3828,11 @@ window.GTAVI_DATA = {
       "tactical": "Preparación #1 del golpe al aeropuerto (solo Jason).",
       "details": "Vigilancia previa de VCIA.",
       "reward": "Preparación VCIA 1/4",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 154
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Close_Surveillance_Walkthrough",
+      "order": 154,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-028",
@@ -3199,9 +3849,11 @@ window.GTAVI_DATA = {
       "tactical": "Preparación #2 del golpe al aeropuerto (solo Jason).",
       "details": "Logística de entrada para VCIA.",
       "reward": "Preparación VCIA 2/4",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 155
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Delivery_Method_Walkthrough",
+      "order": 155,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-029",
@@ -3218,9 +3870,11 @@ window.GTAVI_DATA = {
       "tactical": "Preparación #3 del golpe al aeropuerto (solo Lucía).",
       "details": "Coordinación del equipo para VCIA.",
       "reward": "Preparación VCIA 3/4",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 156
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Team_Building_Walkthrough",
+      "order": 156,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-030",
@@ -3237,9 +3891,11 @@ window.GTAVI_DATA = {
       "tactical": "Última preparación del aeropuerto. Al terminarla guarda en la Ranura 4 y visita el gimnasio de Kordell.",
       "details": "Completa los preparativos previos a VCIA Takedown.",
       "reward": "Desbloquea VCIA Takedown",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 157
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Fully_Catered_Walkthrough",
+      "order": 157,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-031",
@@ -3256,10 +3912,15 @@ window.GTAVI_DATA = {
       "tactical": "1) Guarda en RANURA 4. 2) Visita Three Plate Club en Ajax Gym ahora (cierra permanentemente tras VCIA Takedown).",
       "details": "Última oportunidad para visitar el gimnasio de Kordell y asegurar encargos pendientes del Cap. 4 antes de Sunset.",
       "reward": "Ranura 4 asegurada + Ajax Gym visitado",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089601",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
       "saveSlotId": "slot4",
-      "order": 158
+      "order": 158,
+      "mapPins": [
+        1089601
+      ],
+      "mapPinLabel": "Ajax Gym / Three Plate Club (Kordell)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=gym"
     },
     {
       "id": "c4-032",
@@ -3276,9 +3937,11 @@ window.GTAVI_DATA = {
       "tactical": "ARMA PERDIBLE: durante el tiroteo final en tierra, recoge la ametralladora Francisco's LMG 6 junto al camión siniestrado antes de acabar la misión.",
       "details": "Gran atraco al aeropuerto VCIA. No cierres el tiroteo final sin recoger el arma única junto al camión.",
       "reward": "Ametralladora Francisco's LMG 6",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
-      "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
-      "order": 159
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/VCIA_Takedown_Walkthrough",
+      "order": 159,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-033",
@@ -3295,10 +3958,12 @@ window.GTAVI_DATA = {
       "tactical": "PUNTO DE NO RETORNO: iniciar Sunset suspende el mundo libre hasta Operation Savage Glory (Cap. 5) y cierra el refugio del Cap. 4.",
       "details": "Anula encargos con temporizador restantes del Capítulo 4 y encadena el final del acto.",
       "reward": "Cierre del Cap. 4",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Sunset_Walkthrough",
       "ponrCheckChapter": "ch4",
-      "order": 160
+      "order": 160,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c4-034",
@@ -3315,9 +3980,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión final del Capítulo 4 que da paso al Capítulo 5.",
       "details": "Transición directa a Top of the World, Ma!.",
       "reward": "Acceso al Capítulo 5",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 161
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough",
+      "order": 161,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-001",
@@ -3334,9 +4001,14 @@ window.GTAVI_DATA = {
       "tactical": "Nada más arrancar el Cap. 5, visita el despacho superior del escondite de Raúl en Stockyard para recogerla gratis.",
       "details": "Arma única y gafas disponibles desde el inicio libre del Cap. 5.",
       "reward": "Pistola Raul's 1922 + gafas de sol",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1101570",
       "guideUrl": "https://www.u7buy.com/blog/gta-6-unique-weapons/",
-      "order": 162
+      "order": 162,
+      "mapPins": [
+        1101570
+      ],
+      "mapPinLabel": "Escondite de Raúl (Stockyard)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     },
     {
       "id": "c5-002",
@@ -3353,9 +4025,11 @@ window.GTAVI_DATA = {
       "tactical": "Primera misión principal del Capítulo 5. Sin perdibles exclusivos en este capítulo.",
       "details": "Inicio de la colaboración final con Giorgio y los ORCAs.",
       "reward": "Avance final",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 163
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Bird_in_the_Hand_Walkthrough",
+      "order": 163,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-003",
@@ -3372,9 +4046,11 @@ window.GTAVI_DATA = {
       "tactical": "Segunda misión principal del Capítulo 5.",
       "details": "Avance de la recta final en Vice City.",
       "reward": "Avance final",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 164
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Taking_Liberties_Walkthrough",
+      "order": 164,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-004",
@@ -3391,9 +4067,11 @@ window.GTAVI_DATA = {
       "tactical": "Incluye decisión clave de historia (ayudar o rechazar a Mattia).",
       "details": "Tercera misión del Capítulo 5 con decisión importante.",
       "reward": "Decisión con Mattia",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 165
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/VC_Baby_Walkthrough",
+      "order": 165,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-005",
@@ -3410,9 +4088,11 @@ window.GTAVI_DATA = {
       "tactical": "Cuarta misión principal del Capítulo 5.",
       "details": "Precede directamente al asalto a la Guardia Costera.",
       "reward": "Avance final",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 166
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Doggie_Bag_Walkthrough",
+      "order": 166,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-006",
@@ -3429,9 +4109,11 @@ window.GTAVI_DATA = {
       "tactical": "Al completarla se restaura por completo el mundo libre tras el bloqueo iniciado en Sunset.",
       "details": "Asalto a la Guardia Costera que devuelve la libertad total de exploración.",
       "reward": "Mundo libre restaurado",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 167
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Operation_Savage_Glory_Walkthrough",
+      "order": 167,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-007",
@@ -3448,9 +4130,11 @@ window.GTAVI_DATA = {
       "tactical": "Negociación del acuerdo legal con Abe. Al acabar haz guardado manual antes del desenlace.",
       "details": "Misión previa directa a Protective Custody.",
       "reward": "Desbloquea Protective Custody",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 168
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Honest_Abe_Walkthrough",
+      "order": 168,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-008",
@@ -3467,10 +4151,12 @@ window.GTAVI_DATA = {
       "tactical": "Al aceptar \"Meet with Abe\" el nivel de relación queda congelado hasta los créditos. Guarda manualmente aquí si quieres probar otros finales.",
       "details": "El juego avisa explícitamente (\"Once you sign, there's no going back\"). Tras completar el juego volverás justo aquí.",
       "reward": "Control de finales alternativos",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
+      "mapUrl": "",
       "guideUrl": "https://conquestcapped.com/guides/gta-6/missables/",
       "saveSlotId": "slot4",
-      "order": 169
+      "order": 169,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-009",
@@ -3487,9 +4173,11 @@ window.GTAVI_DATA = {
       "tactical": "Penúltima misión de la campaña; encadena directamente con la misión final.",
       "details": "Secuencia de emboscada y escape hacia el final de la historia.",
       "reward": "Encadena con el final",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 170
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/Protective_Custody_Walkthrough",
+      "order": 170,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-010",
@@ -3506,9 +4194,11 @@ window.GTAVI_DATA = {
       "tactical": "Misión final de la historia principal. Tras los créditos regresas justo antes de Protective Custody con el Postgame abierto.",
       "details": "Asalto final al ático de Giorgio para recuperar el disco duro.",
       "reward": "Campaña completada + Postgame",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/",
-      "guideUrl": "https://www.ign.com/wikis/gta-6/Walkthrough",
-      "order": 171
+      "mapUrl": "",
+      "guideUrl": "https://www.ign.com/wikis/gta-6/The_End_of_the_Road_Walkthrough",
+      "order": 171,
+      "mapPins": [],
+      "mapPinLabel": ""
     },
     {
       "id": "c5-011",
@@ -3525,9 +4215,15 @@ window.GTAVI_DATA = {
       "tactical": "Abre McClane Garage en East Hamlet, sube al Vapid Ganado original de Jason para recuperarlo para siempre en Scooter Bros y recoge la pistola Brian's 1922.",
       "details": "Exclusivo del Postgame junto a Big Shots en Palmetto Avenue. Desbloquea McClane Garage como propiedad adicional, devuelve el coche original de Jason y entrega Brian's 1922.",
       "reward": "Vapid Ganado permanente + McClane Garage + Brian's 1922",
-      "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+      "mapUrl": "https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1096680,1090013",
       "guideUrl": "https://www.vice.com/en/article/gta-6-jasons-vapid-ganado-after-chapter-1/",
-      "order": 172
+      "order": 172,
+      "mapPins": [
+        1096680,
+        1090013
+      ],
+      "mapPinLabel": "McClane Garage + Armería Big Shots (East Hamlet)",
+      "gtabaseUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon"
     }
   ]
 };
