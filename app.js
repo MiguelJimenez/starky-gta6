@@ -641,7 +641,7 @@
               <button class="check-btn ${sl.saved ? "checked" : ""}" data-slot-toggle="${sl.id}" aria-label="Marcar ranura guardada">✓</button>
             </div>
             <p style="font-size:0.82rem; color:var(--muted); margin:8px 0;">${escapeHtml(sl.why)}</p>
-            <input class="slot-input" data-slot-note="${sl.id}" value="${escapeHtml(sl.note)}" placeholder="Ej: Guardado tras Recalibration con $5,000 en Family Savings…">
+            <input class="slot-input" data-slot-note="${sl.id}" value="${escapeHtml(sl.note)}" placeholder="Nota rápida (ej: tras Recalibration, $5k guardados)">
             <div style="margin-top:6px; font-size:0.74rem; color:var(--muted);">
               ${sl.saved ? `✅ Marcada como guardada${sl.date ? " el " + escapeHtml(sl.date) : ""}` : "⏳ Pendiente de guardar en consola"}
             </div>
